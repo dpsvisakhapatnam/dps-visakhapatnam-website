@@ -6,7 +6,7 @@
 3. Preloads the first hero photo on the home page (it is the largest thing on screen).
 
 Naming rule (also used by content.js for photos chosen in the editor):
-    assets/gallery/g9.jpg  ->  assets/rs/gallery-g9-<width>.webp
+    assets/gallery/e08.jpg  ->  assets/rs/gallery-e08-<width>.webp
 Originals stay in place as the fallback `src`, so nothing breaks if a variant is missing.
 """
 import glob

@@ -1,3 +1,5 @@
+import json
+import os
 from core import img, thumb, doc, esc
 from layout import ICON, page, ERP, FEES, PHONE, PHONE_TEL, EMAIL
 
@@ -32,30 +34,29 @@ def days_html(limit=None):
     return ''.join(out)
 
 
-GAL = [
-    ('sports', 'International Yoga Day', 'g1', 'Students and staff pose with International Yoga Day banners', True),
-    ('ceremony', 'Investiture Ceremony', 'g9', 'House captains and prefects at the Investiture Ceremony', False),
-    ('culture', 'Annual celebrations', 'g7', 'Students perform a folk dance in red costumes', False),
-    ('sports', 'Annual Sports Day', 'g18', 'Students form a human pyramid on Sports Day', False),
-    ('culture', 'Annual celebrations', 'g5', 'A large group of performers in traditional dress', True),
-    ('ceremony', 'Annual Awards & Investiture', 'g12', 'Award winners with guests of honour', False),
-    ('sports', 'Annual Sports Day', 'g19', 'Children with colourful umbrellas on the field', False),
-    ('culture', 'Annual celebrations', 'g10', 'Children in traditional outfits on stage', False),
-    ('sports', '23rd Annual Sports Day', 'g17', 'Sports Day podium with medal winners', False),
-    ('culture', 'Annual celebrations', 'g13', 'Students in colourful costumes on stage', False),
-    ('ceremony', 'Scholar Badge presentation', 'g4', 'Students holding certificates with teachers', False),
-    ('sports', 'March past', 'g14', 'March past with a house flag', False),
-    ('culture', 'Pedda Panduga Celebrations', 'g21', 'Guests and students at Pedda Panduga celebrations', True),
-    ('culture', 'Grandparents’ Day', 'g16', 'Children light a lamp at Grandparents’ Day', False),
-    ('sports', 'Yoga session', 'g3', 'Students seated for a yoga session', False),
-    ('ceremony', 'Annual Sports Day', 'g22', 'Young athletes with certificates on the field', False),
-]
+def _load_gal():
+    """The photo strip / gallery grid comes from content/gallery.json, the file the school edits in the admin."""
+    try:
+        data = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'content', 'gallery.json'), encoding='utf8'))
+    except (OSError, ValueError):
+        return []
+    out = []
+    for it in data.get('items', []):
+        path = (it.get('image') or '').lstrip('/')
+        if not path:
+            continue
+        g = path[len('assets/gallery/'):-4] if path.startswith('assets/gallery/') and path.endswith('.jpg') else path
+        out.append((it.get('category', 'culture'), it.get('caption', ''), g, it.get('alt') or it.get('caption', ''), bool(it.get('wide'))))
+    return out
+
+
+GAL = _load_gal()
 
 
 def gallery_html(items=GAL, limit=None):
     out = []
     for c, cap, g, alt, wide in items[:limit] if limit else items:
-        out.append(f'<button data-c="{c}" data-cap="{esc(cap)}" class="g{" wide" if wide else ""}"><img loading="lazy" src="assets/gallery/{g}.jpg" alt="{esc(alt)}"></button>')
+        out.append(f'<button data-c="{c}" data-cap="{esc(cap)}" class="g{" wide" if wide else ""}"><img loading="lazy" src="{g if "/" in g else f"assets/gallery/{g}.jpg"}" alt="{esc(alt)}"></button>')
     return ''.join(out)
 
 
@@ -104,11 +105,11 @@ def build_index():
     body = f'''
 <section class="hero" aria-label="Welcome">
   <div class="slides" aria-hidden="true">
-    <div class="slide on"><img src="assets/gallery/g9.jpg" alt="" fetchpriority="high"></div>
-    <div class="slide"><img data-hero data-src="assets/gallery/g7.jpg" alt=""></div>
-    <div class="slide"><img data-hero data-src="assets/gallery/g13.jpg" alt=""></div>
-    <div class="slide"><img data-hero data-src="assets/gallery/g18.jpg" alt=""></div>
-    <div class="slide"><img data-hero data-src="assets/gallery/g21.jpg" alt=""></div>
+    <div class="slide on"><img src="assets/gallery/e08.jpg" alt="" fetchpriority="high"></div>
+    <div class="slide"><img data-hero data-src="assets/gallery/e03.jpg" alt=""></div>
+    <div class="slide"><img data-hero data-src="assets/gallery/e11.jpg" alt=""></div>
+    <div class="slide"><img data-hero data-src="assets/gallery/e16.jpg" alt=""></div>
+    <div class="slide"><img data-hero data-src="assets/gallery/e13.jpg" alt=""></div>
   </div>
   <div class="wrap hero-inner">
     <p class="eyebrow" data-text="hero_eyebrow">Established 1991 · Under the aegis of the DPS Society, New Delhi</p>
@@ -152,7 +153,7 @@ def build_index():
       <p>The school inculcates personal hygiene, neatness, cleanliness, graceful manners and discipline, in an environment that fosters a spirit of enquiry and keen competition — with personal attention to every child and a competent, supportive staff.</p></div>
       <p><a class="btn btn-green" href="about.html">Read our story</a></p>
     </div>
-    <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/g12.jpg" alt="Annual Awards and Investiture ceremony" loading="lazy"></div>
+    <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/e25.jpg" alt="Guests and teachers hold certificates at the Investiture Ceremony" loading="lazy"></div>
   </div>
   <div class="four reveal" style="margin:56px 0 40px" aria-label="Our four dimensions">
     <article><span class="ico">◆</span><h3>Body</h3><p>to live</p></article>

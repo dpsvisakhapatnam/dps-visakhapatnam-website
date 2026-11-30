@@ -1,164 +1,242 @@
 {
   "items": [
     {
-      "category": "culture",
-      "wide": false,
-      "image": "/uploads/20240504_114103.jpg",
-      "caption": "School Front View"
-    },
-    {
-      "image": "assets/gallery/g1.jpg",
-      "caption": "International Yoga Day",
-      "category": "sports",
-      "wide": true,
-      "alt": "Students and staff pose with International Yoga Day banners"
-    },
-    {
-      "image": "assets/gallery/g9.jpg",
-      "caption": "Investiture Ceremony",
+      "image": "assets/gallery/e24.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": false,
-      "alt": "House captains and prefects at the Investiture Ceremony"
+      "wide": true,
+      "alt": "Students in blazers on stage at the Annual Award Function"
     },
     {
-      "image": "assets/gallery/g7.jpg",
-      "caption": "Annual celebrations",
-      "category": "culture",
-      "wide": false,
-      "alt": "Students perform a folk dance in red costumes"
-    },
-    {
-      "image": "assets/gallery/g18.jpg",
-      "caption": "Annual Sports Day",
-      "category": "sports",
-      "wide": false,
-      "alt": "Students form a human pyramid on Sports Day"
-    },
-    {
-      "image": "assets/gallery/g5.jpg",
-      "caption": "Annual celebrations",
+      "image": "assets/gallery/e08.jpg",
+      "caption": "Cultural performance",
       "category": "culture",
       "wide": true,
-      "alt": "A large group of performers in traditional dress"
+      "alt": "Students perform a group dance on the school stage"
     },
     {
-      "image": "assets/gallery/g12.jpg",
-      "caption": "Annual Awards & Investiture",
-      "category": "ceremony",
-      "wide": false,
-      "alt": "Award winners with guests of honour"
-    },
-    {
-      "image": "assets/gallery/g19.jpg",
-      "caption": "Annual Sports Day",
-      "category": "sports",
-      "wide": false,
-      "alt": "Children with colourful umbrellas on the field"
-    },
-    {
-      "image": "assets/gallery/g10.jpg",
-      "caption": "Annual celebrations",
-      "category": "culture",
-      "wide": false,
-      "alt": "Children in traditional outfits on stage"
-    },
-    {
-      "image": "assets/gallery/g17.jpg",
-      "caption": "23rd Annual Sports Day",
-      "category": "sports",
-      "wide": false,
-      "alt": "Sports Day podium with medal winners"
-    },
-    {
-      "image": "assets/gallery/g13.jpg",
-      "caption": "Annual celebrations",
-      "category": "culture",
-      "wide": false,
-      "alt": "Students in colourful costumes on stage"
-    },
-    {
-      "image": "assets/gallery/g4.jpg",
-      "caption": "Scholar Badge presentation",
-      "category": "ceremony",
-      "wide": false,
-      "alt": "Students holding certificates with teachers"
-    },
-    {
-      "image": "assets/gallery/g14.jpg",
-      "caption": "March past",
-      "category": "sports",
-      "wide": false,
-      "alt": "March past with a house flag"
-    },
-    {
-      "image": "assets/gallery/g21.jpg",
-      "caption": "Pedda Panduga Celebrations",
+      "image": "assets/gallery/e03.jpg",
+      "caption": "Grandparents’ Day",
       "category": "culture",
       "wide": true,
-      "alt": "Guests and students at Pedda Panduga celebrations"
+      "alt": "Children and grandparents on stage at Grandparents’ Day"
     },
     {
-      "image": "assets/gallery/g16.jpg",
+      "image": "assets/gallery/e01.jpg",
       "caption": "Grandparents’ Day",
       "category": "culture",
       "wide": false,
-      "alt": "Children light a lamp at Grandparents’ Day"
+      "alt": "Children dance in red costumes on stage at Grandparents’ Day"
     },
     {
-      "image": "assets/gallery/g3.jpg",
-      "caption": "Yoga session",
-      "category": "sports",
-      "wide": false,
-      "alt": "Students seated for a yoga session"
+      "image": "assets/gallery/e25.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
+      "category": "ceremony",
+      "wide": true,
+      "alt": "Guests and teachers hold certificates at the Investiture Ceremony"
     },
     {
-      "image": "assets/gallery/g22.jpg",
-      "caption": "Annual Sports Day",
+      "image": "assets/gallery/e20.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
       "wide": false,
-      "alt": "Young athletes with certificates on the field"
+      "alt": "Students in green blazers stand in line at the Investiture Ceremony"
     },
     {
-      "image": "assets/gallery/g8.jpg",
-      "caption": "Investiture Ceremony",
-      "category": "ceremony",
-      "wide": false,
-      "alt": "Chief guests present a memento at the Investiture Ceremony"
-    },
-    {
-      "image": "assets/gallery/g6.jpg",
-      "caption": "Annual celebrations",
+      "image": "assets/gallery/e10.jpg",
+      "caption": "Cultural performance",
       "category": "culture",
       "wide": false,
-      "alt": "Performers in colourful traditional costume"
+      "alt": "Students in Shiva and Parvati costumes perform a classical dance"
     },
     {
-      "image": "assets/gallery/g11.jpg",
-      "caption": "Grandparents’ Day",
+      "image": "assets/gallery/e14.jpg",
+      "caption": "Cultural performance",
       "category": "culture",
       "wide": false,
-      "alt": "Children in pastel outfits on stage"
+      "alt": "A dancer in a green costume holds a trident on stage"
     },
     {
-      "image": "assets/gallery/g15.jpg",
-      "caption": "Scholar Badge presentation",
-      "category": "ceremony",
+      "image": "assets/gallery/e15.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
       "wide": false,
-      "alt": "Students in blazers on the field"
+      "alt": "Students dressed as Krishna and Radha dance on stage"
     },
     {
-      "image": "assets/gallery/g20.jpg",
-      "caption": "Pedda Panduga Celebrations",
-      "category": "ceremony",
+      "image": "assets/gallery/e16.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
       "wide": false,
-      "alt": "Guests receive mementos on stage"
+      "alt": "Students in Krishna-themed costumes pose on stage"
     },
     {
-      "image": "assets/gallery/g2.jpg",
-      "caption": "Workshop",
+      "image": "assets/gallery/e17.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": false,
+      "alt": "A student in a serpent costume performs on stage"
+    },
+    {
+      "image": "assets/gallery/e13.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": false,
+      "alt": "Dancers in red costumes perform a folk dance on stage"
+    },
+    {
+      "image": "assets/gallery/e06.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": false,
+      "alt": "Dancers in green classical costumes perform on stage"
+    },
+    {
+      "image": "assets/gallery/e09.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": false,
+      "alt": "Dancers in red costumes perform on stage"
+    },
+    {
+      "image": "assets/gallery/e11.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": true,
+      "alt": "A group of dancers in colourful costumes on stage"
+    },
+    {
+      "image": "assets/gallery/e12.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": false,
+      "alt": "A dancer with many painted arms performs a classical dance"
+    },
+    {
+      "image": "assets/gallery/e26.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
+      "category": "culture",
+      "wide": false,
+      "alt": "Young children in lilac costumes dance at the Investiture Ceremony"
+    },
+    {
+      "image": "assets/gallery/e27.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
       "wide": false,
-      "alt": "A speaker addresses a gathering in the hall"
+      "alt": "Two students speak at the microphone on stage"
+    },
+    {
+      "image": "assets/gallery/e23.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
+      "category": "ceremony",
+      "wide": false,
+      "alt": "A guest presents an award for 100% attendance to students in blazers"
+    },
+    {
+      "image": "assets/gallery/e22.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
+      "category": "ceremony",
+      "wide": false,
+      "alt": "Students in blazers raise their hands to take the oath"
+    },
+    {
+      "image": "assets/gallery/e21.jpg",
+      "caption": "Annual Award Function & Investiture Ceremony",
+      "category": "ceremony",
+      "wide": false,
+      "alt": "Students in blazers and white uniforms stand in rows on stage"
+    },
+    {
+      "image": "assets/gallery/e07.jpg",
+      "caption": "Certificate presentation",
+      "category": "ceremony",
+      "wide": false,
+      "alt": "A student receives a certificate while teachers and students applaud"
+    },
+    {
+      "image": "assets/gallery/e02.jpg",
+      "caption": "Cultural performance",
+      "category": "culture",
+      "wide": false,
+      "alt": "Students in red scarves join hands on stage at a school event"
+    },
+    {
+      "image": "assets/gallery/e33.jpg",
+      "caption": "Fancy dress",
+      "category": "culture",
+      "wide": false,
+      "alt": "Two children dressed as a Minion and SpongeBob"
+    },
+    {
+      "image": "assets/gallery/e19.jpg",
+      "caption": "School rally",
+      "category": "life",
+      "wide": false,
+      "alt": "Students with tricolour sashes and a flag at a school rally"
+    },
+    {
+      "image": "assets/gallery/e18.jpg",
+      "caption": "Puppet show",
+      "category": "life",
+      "wide": false,
+      "alt": "A presenter with a puppet speaks to students seated in the hall"
+    },
+    {
+      "image": "assets/gallery/e05.jpg",
+      "caption": "School hall",
+      "category": "life",
+      "wide": false,
+      "alt": "Students sit together in rows in the school hall"
+    },
+    {
+      "image": "assets/gallery/e04.jpg",
+      "caption": "Guest talk",
+      "category": "life",
+      "wide": false,
+      "alt": "A guest speaker addresses students seated in the hall"
+    },
+    {
+      "image": "assets/gallery/e28.jpg",
+      "caption": "Celebration",
+      "category": "life",
+      "wide": false,
+      "alt": "Teachers and staff cut a cake at a celebration"
+    },
+    {
+      "image": "assets/gallery/e29.jpg",
+      "caption": "Activity session",
+      "category": "life",
+      "wide": false,
+      "alt": "A guest shows an activity at a table in the hall"
+    },
+    {
+      "image": "assets/gallery/e30.jpg",
+      "caption": "School trip",
+      "category": "life",
+      "wide": false,
+      "alt": "A large group of students and teachers photographed in front of a historic building"
+    },
+    {
+      "image": "assets/gallery/e31.jpg",
+      "caption": "Tree plantation",
+      "category": "life",
+      "wide": false,
+      "alt": "Students plant a sapling together"
+    },
+    {
+      "image": "assets/gallery/e32.jpg",
+      "caption": "Activity session",
+      "category": "life",
+      "wide": false,
+      "alt": "A teacher helps children with an activity"
+    },
+    {
+      "image": "assets/gallery/e34.jpg",
+      "caption": "Pottery",
+      "category": "life",
+      "wide": false,
+      "alt": "Students watch a potter shape a clay pot"
     }
   ]
 }

@@ -216,7 +216,7 @@ def add_ids(body):
     return re.sub(r'<(h[23])([^>]*)>(.*?)</\1>', rep, body, flags=re.S)
 
 
-def page(fname, title, desc, active, body, extra_head='', og_img='assets/gallery/g9.jpg'):
+def page(fname, title, desc, active, body, extra_head='', og_img='assets/gallery/e08.jpg'):
     body = add_ids(body)
     full_title = f'{title} · {SITE}' if fname != 'index.html' else SITE + ' — Service before Self'
     return f'''<!doctype html>

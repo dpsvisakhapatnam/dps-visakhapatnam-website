@@ -195,7 +195,7 @@ collections:
             fields:
               - { label: "Photo", name: image, widget: image, allow_multiple: false }
               - { label: "Caption", name: caption, widget: string }
-              - { label: "Group", name: category, widget: select, options: [{ label: "Ceremonies", value: ceremony }, { label: "Culture", value: culture }, { label: "Sports & wellness", value: sports }], default: culture }
+              - { label: "Group", name: category, widget: select, options: [{ label: "Ceremonies", value: ceremony }, { label: "Culture", value: culture }, { label: "Sports & wellness", value: sports }, { label: "School life", value: life }], default: culture }
               - { label: "Show larger (double width)", name: wide, widget: boolean, default: false, required: false }
               - { label: "Short description for accessibility (optional)", name: alt, widget: string, required: false }
       - name: albums

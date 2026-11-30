@@ -10,12 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALBUMS = [('AntiCrackerRally', 'Anti Cracker Rally'), ('CapacityBuildingProgramme', 'Capacity Building Programme'), ('Exhibition', 'Exhibition'), ('GandhiJayanti', 'Gandhi Jayanti'),
           ('IHD', 'Inter House Dance'), ('Investiture', 'Investiture Ceremony'), ('RepublicDay', 'Republic Day Ceremony'), ('Sankranti', 'Sankranti Celebrations'),
           ('SportsDay', 'Sports Day Celebrations'), ('Swaranjali', 'Swaranjali Inter DPS Competitions')]
-EXTRA_GAL = [('ceremony', 'Investiture Ceremony', 'g8', 'Chief guests present a memento at the Investiture Ceremony', False),
-             ('culture', 'Annual celebrations', 'g6', 'Performers in colourful traditional costume', False),
-             ('culture', 'Grandparents’ Day', 'g11', 'Children in pastel outfits on stage', False),
-             ('ceremony', 'Scholar Badge presentation', 'g15', 'Students in blazers on the field', False),
-             ('ceremony', 'Pedda Panduga Celebrations', 'g20', 'Guests receive mementos on stage', False),
-             ('ceremony', 'Workshop', 'g2', 'A speaker addresses a gathering in the hall', False)]
+EXTRA_GAL = []  # kept only so seed.py can still import it
 
 REG = 'https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/registration/'
 REC = 'https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/Recruitment/'
@@ -59,13 +54,13 @@ def build_campus():
   <div class="reveal prose"><p class="eyebrow dark">Various activities</p><h2>Conducting morning assemblies</h2>
     <div data-md="assembly_md"><p>Morning Assembly is conducted by one particular class for the whole week. It is held on Mondays, Wednesdays and Fridays. On Mondays and Wednesdays it is held in English and on Fridays in Telugu / Hindi / Sanskrit.</p>
     <p>The Morning Assembly begins with ‘Vande Mataram’ and is followed by prayers, then mass PT, Patriotic Song, Scripture, Reading News, Speeches, Recitation of Poetry, a few creative demonstrations, and ends with the ‘National Anthem’. This provides the school with an excellent opportunity to develop the overall personality of the students and helps them shed their stage fear.</p></div></div>
-  <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/g10.jpg" alt="Children on stage" loading="lazy"></div>
+  <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/e05.jpg" alt="Students sit together in rows in the school hall" loading="lazy"></div>
 </div></section>
 
 <section class="section alt" id="council"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">Academic year 2025-26</p><h2>Student Council — our flag bearers</h2><p data-md="council_md">The Student Council of DPS Visakhapatnam includes the Senior School council, House Prefects and Vice House Prefects, installed at the annual Investiture Ceremony.</p></div>
   <div class="grid g3 reveal"><div class="card"><div class="ico">{ICON['users']}</div><h3>Senior School</h3><p>Head Boy, Head Girl and senior council members.</p></div><div class="card"><div class="ico">{ICON['trophy']}</div><h3>House Prefects</h3><p>One for each of the four houses.</p></div><div class="card"><div class="ico">{ICON['heart']}</div><h3>Vice House Prefects</h3><p>Supporting prefects in each house.</p></div></div>
-  <div class="grid g2" style="margin-top:20px"><div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/g9.jpg" alt="Investiture ceremony group" loading="lazy"></div><div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/g12.jpg" alt="Investiture ceremony awards" loading="lazy"></div></div>
+  <div class="grid g2" style="margin-top:20px"><div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/e22.jpg" alt="Students in blazers raise their hands to take the oath" loading="lazy"></div><div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/e23.jpg" alt="A guest presents an award for 100% attendance to students in blazers" loading="lazy"></div></div>
 </div></section>
 
 <section class="section" id="discipline"><div class="wrap">
@@ -103,11 +98,14 @@ def build_gallery():
         data[k] = [dict(src=p, cap=name) for p in photos]
         meta = f"{len(photos)} photo{'' if len(photos) == 1 else 's'}" + (f' · {esc(year)}' if year else '')
         albums.append(f'<button class="album" data-album="{k}"><img src="{photos[0]}" alt="{esc(name)}" loading="lazy" decoding="async"><div><b>{esc(name)}</b><span>{meta}</span></div></button>')
-    all_items = GAL + EXTRA_GAL
+    all_items = GAL
+    labels = [('ceremony', 'Ceremonies'), ('culture', 'Culture'), ('life', 'School life'), ('sports', 'Sports &amp; wellness')]
+    present = {c for c, *_ in all_items}
+    chips = '<button class="chip on" data-f="all">All</button>' + ''.join(f'<button class="chip" data-f="{k}">{t}</button>' for k, t in labels if k in present)
     body = hero_page('Photo Gallery', 'Celebrations, competitions and everyday moments from DPS Visakhapatnam.') + subnav([('latest', 'Latest activities'), ('albums', 'Event albums')]) + f'''
 <section class="section" id="latest"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">Glimpses of our latest activities</p><h2>Latest activities</h2></div>
-  <div class="filters reveal" role="group" aria-label="Filter photos"><button class="chip on" data-f="all">All</button><button class="chip" data-f="ceremony">Ceremonies</button><button class="chip" data-f="culture">Culture</button><button class="chip" data-f="sports">Sports &amp; wellness</button></div>
+  <div class="filters reveal" role="group" aria-label="Filter photos">{chips}</div>
   <div class="gallery" id="gallery">{gallery_html(all_items)}</div>
 </div></section>
 <section class="section alt" id="albums"><div class="wrap">
@@ -314,7 +312,7 @@ def build_contact():
 <section class="section" id="alumni"><div class="wrap split">
   <div class="reveal"><p class="eyebrow dark">Alumni</p><h2>Once a DPSian, always a DPSian</h2><p>Our alumni carry the spirit of “Service before Self” into every field. Graduates are welcome to reconnect with the school, mentor current students and visit campus.</p>
     <p><a class="btn btn-green" href="mailto:{EMAIL}?subject=Alumni%20connect">Write to the alumni desk</a></p></div>
-  <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/g15.jpg" alt="Students on the school field" loading="lazy"></div>
+  <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/e20.jpg" alt="Students in green blazers stand in line at the Investiture Ceremony" loading="lazy"></div>
 </div></section>'''
     return page('contact.html', 'Contact Us', 'Contact Delhi Public School Visakhapatnam Steel Plant: address, phone, email, map and campus visit request.', 'More', body)
 
