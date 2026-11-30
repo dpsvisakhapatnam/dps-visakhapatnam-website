@@ -133,7 +133,7 @@ def header(active):
 
 
 # Official Pivo Labs address: put it here once confirmed and the credit becomes a link everywhere.
-PIVO_URL = ''
+PIVO_URL = 'https://pivolabs.co.in'
 
 
 def footer():
