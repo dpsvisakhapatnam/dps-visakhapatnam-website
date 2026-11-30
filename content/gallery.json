@@ -4,239 +4,273 @@
       "image": "assets/gallery/e24.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": true,
-      "alt": "Students in blazers on stage at the Annual Award Function"
+      "alt": "Students in blazers on stage at the Annual Award Function",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e08.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": true,
-      "alt": "Students perform a group dance on the school stage"
+      "alt": "Students perform a group dance on the school stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e03.jpg",
       "caption": "Grandparents’ Day",
       "category": "culture",
-      "wide": true,
-      "alt": "Children and grandparents on stage at Grandparents’ Day"
+      "alt": "Children and grandparents on stage at Grandparents’ Day",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e01.jpg",
       "caption": "Grandparents’ Day",
       "category": "culture",
-      "wide": false,
-      "alt": "Children dance in red costumes on stage at Grandparents’ Day"
+      "alt": "Children dance in red costumes on stage at Grandparents’ Day",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e25.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": true,
-      "alt": "Guests and teachers hold certificates at the Investiture Ceremony"
+      "alt": "Guests and teachers hold certificates at the Investiture Ceremony",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e20.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": false,
-      "alt": "Students in green blazers stand in line at the Investiture Ceremony"
+      "alt": "Students in green blazers stand in line at the Investiture Ceremony",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e10.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Students in Shiva and Parvati costumes perform a classical dance"
+      "alt": "Students in Shiva and Parvati costumes perform a classical dance",
+      "w": 1706,
+      "h": 2560
     },
     {
       "image": "assets/gallery/e14.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "A dancer in a green costume holds a trident on stage"
+      "alt": "A dancer in a green costume holds a trident on stage",
+      "w": 1706,
+      "h": 2560
     },
     {
       "image": "assets/gallery/e15.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Students dressed as Krishna and Radha dance on stage"
+      "alt": "Students dressed as Krishna and Radha dance on stage",
+      "w": 1706,
+      "h": 2560
     },
     {
       "image": "assets/gallery/e16.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Students in Krishna-themed costumes pose on stage"
+      "alt": "Students in Krishna-themed costumes pose on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e17.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "A student in a serpent costume performs on stage"
+      "alt": "A student in a serpent costume performs on stage",
+      "w": 1706,
+      "h": 2560
     },
     {
       "image": "assets/gallery/e13.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Dancers in red costumes perform a folk dance on stage"
+      "alt": "Dancers in red costumes perform a folk dance on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e06.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Dancers in green classical costumes perform on stage"
+      "alt": "Dancers in green classical costumes perform on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e09.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Dancers in red costumes perform on stage"
+      "alt": "Dancers in red costumes perform on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e11.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": true,
-      "alt": "A group of dancers in colourful costumes on stage"
+      "alt": "A group of dancers in colourful costumes on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e12.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "A dancer with many painted arms performs a classical dance"
+      "alt": "A dancer with many painted arms performs a classical dance",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e26.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "culture",
-      "wide": false,
-      "alt": "Young children in lilac costumes dance at the Investiture Ceremony"
+      "alt": "Young children in lilac costumes dance at the Investiture Ceremony",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e27.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": false,
-      "alt": "Two students speak at the microphone on stage"
+      "alt": "Two students speak at the microphone on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e23.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": false,
-      "alt": "A guest presents an award for 100% attendance to students in blazers"
+      "alt": "A guest presents an award for 100% attendance to students in blazers",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e22.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": false,
-      "alt": "Students in blazers raise their hands to take the oath"
+      "alt": "Students in blazers raise their hands to take the oath",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e21.jpg",
       "caption": "Annual Award Function & Investiture Ceremony",
       "category": "ceremony",
-      "wide": false,
-      "alt": "Students in blazers and white uniforms stand in rows on stage"
+      "alt": "Students in blazers and white uniforms stand in rows on stage",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e07.jpg",
       "caption": "Certificate presentation",
       "category": "ceremony",
-      "wide": false,
-      "alt": "A student receives a certificate while teachers and students applaud"
+      "alt": "A student receives a certificate while teachers and students applaud",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e02.jpg",
       "caption": "Cultural performance",
       "category": "culture",
-      "wide": false,
-      "alt": "Students in red scarves join hands on stage at a school event"
+      "alt": "Students in red scarves join hands on stage at a school event",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e33.jpg",
       "caption": "Fancy dress",
       "category": "culture",
-      "wide": false,
-      "alt": "Two children dressed as a Minion and SpongeBob"
+      "alt": "Two children dressed as a Minion and SpongeBob",
+      "w": 960,
+      "h": 1280
     },
     {
       "image": "assets/gallery/e19.jpg",
       "caption": "School rally",
       "category": "life",
-      "wide": false,
-      "alt": "Students with tricolour sashes and a flag at a school rally"
+      "alt": "Students with tricolour sashes and a flag at a school rally",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e18.jpg",
       "caption": "Puppet show",
       "category": "life",
-      "wide": false,
-      "alt": "A presenter with a puppet speaks to students seated in the hall"
+      "alt": "A presenter with a puppet speaks to students seated in the hall",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e05.jpg",
       "caption": "School hall",
       "category": "life",
-      "wide": false,
-      "alt": "Students sit together in rows in the school hall"
+      "alt": "Students sit together in rows in the school hall",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e04.jpg",
       "caption": "Guest talk",
       "category": "life",
-      "wide": false,
-      "alt": "A guest speaker addresses students seated in the hall"
+      "alt": "A guest speaker addresses students seated in the hall",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e28.jpg",
       "caption": "Celebration",
       "category": "life",
-      "wide": false,
-      "alt": "Teachers and staff cut a cake at a celebration"
+      "alt": "Teachers and staff cut a cake at a celebration",
+      "w": 1800,
+      "h": 1200
     },
     {
       "image": "assets/gallery/e29.jpg",
       "caption": "Activity session",
       "category": "life",
-      "wide": false,
-      "alt": "A guest shows an activity at a table in the hall"
+      "alt": "A guest shows an activity at a table in the hall",
+      "w": 1280,
+      "h": 852
     },
     {
       "image": "assets/gallery/e30.jpg",
       "caption": "School trip",
       "category": "life",
-      "wide": false,
-      "alt": "A large group of students and teachers photographed in front of a historic building"
+      "alt": "A large group of students and teachers photographed in front of a historic building",
+      "w": 1280,
+      "h": 583
     },
     {
       "image": "assets/gallery/e31.jpg",
       "caption": "Tree plantation",
       "category": "life",
-      "wide": false,
-      "alt": "Students plant a sapling together"
+      "alt": "Students plant a sapling together",
+      "w": 960,
+      "h": 1280
     },
     {
       "image": "assets/gallery/e32.jpg",
       "caption": "Activity session",
       "category": "life",
-      "wide": false,
-      "alt": "A teacher helps children with an activity"
+      "alt": "A teacher helps children with an activity",
+      "w": 1280,
+      "h": 720
     },
     {
       "image": "assets/gallery/e34.jpg",
       "caption": "Pottery",
       "category": "life",
-      "wide": false,
-      "alt": "Students watch a potter shape a clay pot"
+      "alt": "Students watch a potter shape a clay pot",
+      "w": 960,
+      "h": 1280
     }
   ]
 }

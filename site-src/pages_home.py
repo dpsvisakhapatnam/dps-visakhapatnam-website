@@ -109,7 +109,7 @@ def build_index():
     <div class="slide"><img data-hero data-src="assets/gallery/e03.jpg" alt=""></div>
     <div class="slide"><img data-hero data-src="assets/gallery/e11.jpg" alt=""></div>
     <div class="slide"><img data-hero data-src="assets/gallery/e16.jpg" alt=""></div>
-    <div class="slide"><img data-hero data-src="assets/gallery/e13.jpg" alt=""></div>
+    <div class="slide"><img data-hero data-src="assets/gallery/e12.jpg" alt=""></div>
   </div>
   <div class="wrap hero-inner">
     <p class="eyebrow" data-text="hero_eyebrow">Established 1991 · Under the aegis of the DPS Society, New Delhi</p>

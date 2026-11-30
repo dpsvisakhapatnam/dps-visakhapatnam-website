@@ -146,7 +146,7 @@
     const el = $('#gallery'); let it = (g && g.items) || []; if (!it.length) return;
     const lim = +el.dataset.limit; if (lim) it = it.slice(0, lim);
     document.querySelectorAll('.filters .chip[data-f]').forEach(c => { c.hidden = c.dataset.f !== 'all' && !it.some(i => (i.category || 'culture') === c.dataset.f); });
-    el.innerHTML = it.map((i, k) => `<button data-c="${esc(i.category || 'culture')}" data-cap="${esc(i.caption || '')}" class="g${i.wide ? ' wide' : ''}">${imgTag(i.image, 640, i.alt || i.caption || 'School photo', k < 4 ? 'loading="eager"' : '')}</button>`).join('');
+    el.innerHTML = it.map((i, k) => `<button data-c="${esc(i.category || 'culture')}" data-cap="${esc(i.caption || '')}" class="g${i.wide ? ' wide' : ''}">${imgTag(i.image, 640, i.alt || i.caption || 'School photo', (k < 4 ? 'loading="eager" ' : '') + (i.w && i.h ? `width="${i.w}" height="${i.h}"` : ''))}</button>`).join('');
   });
   job('#albumsList', ['albums'], a => {
     const al = (a && a.items) || []; if (!al.length) return;
