@@ -108,7 +108,7 @@ def run():
                               ('No. of Girls Toilets', '5'), ('No. of Boys Toilets', '7'), ('Link of YouTube video of the inspection of school covering the infrastructure of the school', 'N.A.')]),
         'school_info': kv(INFO_KV),
         'smc': [{'name': n, 'post': r, 'address': a, 'tenure': t} for n, r, a, t in SMC],
-        'committees_note': 'In accordance with CBSE Circular No. 19/2017 dated 12th September 2017, the following committees have been constituted:',
+        'committees_note': 'In accordance with the CBSE guidelines, the following committees have been re-constituted in the school (Office Order DPS VSP/2026-27/81 dated 22.06.2026):',
         'committees': [{'committee': c, 'members': m} for c, m in COMM],
         'pta': [{'class': c, 'name': n} for c, n in PTA],
         'pta_file': D('PTA Members 2026-27.pdf'), 'affiliation_file': D('aff_doc.pdf')})

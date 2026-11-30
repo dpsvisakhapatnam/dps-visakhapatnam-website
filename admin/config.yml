@@ -531,7 +531,20 @@ collections:
               - { label: "Date (1-31) — for fixed dates", name: day, widget: number, value_type: int, min: 1, max: 31, required: false }
               - { label: "Which one (1 = first … 4 = fourth) — for “Nth weekday” days", name: nth, widget: number, value_type: int, min: 1, max: 4, required: false }
               - { label: "Weekday — for “Nth weekday” days", name: weekday, widget: select, required: false, options: [{ label: "Sunday", value: 0 }, { label: "Monday", value: 1 }, { label: "Tuesday", value: 2 }, { label: "Wednesday", value: 3 }, { label: "Thursday", value: 4 }, { label: "Friday", value: 5 }, { label: "Saturday", value: 6 }] }
-          - { label: "Student strength (image of the table)", name: strength_image, widget: image, allow_multiple: false }
+          - { label: "Student strength: academic year", name: strength_year, widget: string, hint: "e.g. 2026-27" }
+          - label: "Student strength: class-wise table"
+            name: strength_rows
+            widget: list
+            label_singular: "class"
+            summary: "{{fields.class}} · total {{fields.total}}"
+            hint: "One row per class, with the last row named Total. Type a dash (-) for none."
+            fields:
+              - { label: "Class", name: class, widget: string, hint: "e.g. I, II … XII, or Total for the last row" }
+              - { label: "NVSP", name: nvsp, widget: string }
+              - { label: "VSP", name: vsp, widget: string }
+              - { label: "Staff", name: staff, widget: string }
+              - { label: "RTE", name: rte, widget: string }
+              - { label: "Total", name: total, widget: string }
           - label: "Staff training records"
             name: training
             widget: list

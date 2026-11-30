@@ -344,35 +344,31 @@
       "tenure": "Until further posting"
     }
   ],
-  "committees_note": "In accordance with CBSE Circular No. 19/2017 dated 12th September 2017, the following committees have been constituted:",
+  "committees_note": "In accordance with the CBSE guidelines, the following committees have been re-constituted in the school (Office Order DPS VSP/2026-27/81 dated 22.06.2026):",
   "committees": [
     {
       "committee": "Redressal of Public Grievance",
-      "members": "Ms K V R S Madhuri (TGT) · Mr B Mutyala Rao (Office Superintendent) · Mr T Srinivas Rao (LDC)"
+      "members": "T N Nagini · Debjani Paul · G Sandhya Rani"
     },
     {
       "committee": "Redressal of Staff Grievances",
-      "members": "Ms T Nagini (PGT) · Mr N V S V N Murthy (TGT) · Ms K V R S Madhuri (TGT)"
+      "members": "V D Sasi Prabha · P Nirmala · K Muralidhar Rao"
     },
     {
       "committee": "Redressal of Parents’ Grievances",
-      "members": "Ms A Sreedevi (TGT) · Ms P Sarada (PRT) · Ms N D Sasiprabha (PRT)"
+      "members": "V Sreedevi · P Sharda · Sagarika Satpathy"
     },
     {
       "committee": "Redressal of Students’ Grievances",
-      "members": "Ms Kavita Pandey (PGT) · Mr P Naagendra (PRT) · Ms Sridevi Vasantha Rao (PRT)"
-    },
-    {
-      "committee": "Internal Complaints Committee",
-      "members": "Ms G S Rajyalakshmi (TGT) · Ms J X Juliana Nirmala (TGT) · Ms V Sreedevi (PRT)"
+      "members": "Kavita Pandey · K V Ranganayaki · Ravi Kommuri"
     },
     {
       "committee": "Sexual Harassment Committee",
-      "members": "Ms C B Jeevakala (TGT) · Ms Sibani Patnaik (TGT) · Mr N V S V N Murthy (TGT) · Ms Sushree Samantaray (PRT) · Mr Navin Kumar Karan (PRT)"
+      "members": "P S Rajya Lakshmi · Mamata Choudary · L Girija · Vandana Pathak · V Venkata Rao"
     },
     {
       "committee": "Protection of Children from Sexual Offence",
-      "members": "Ms Vijayalaxmi Naidu (TGT) · Ms L Maruti Devi (PRT) · Ms K V Ranganayaki (PRT) · Mr U Rama Krishna (PRT)"
+      "members": "N V S V N Murthy · P Jyothi Reddy · L Maruthi Devi · S Aruna · J K Nayak"
     }
   ],
   "pta": [

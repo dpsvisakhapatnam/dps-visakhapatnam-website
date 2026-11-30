@@ -183,6 +183,7 @@
   const TPL = {
     stat: i => `<div><b>${esc(i.number)}</b><span>${esc(i.label)}</span></div>`,
     why: (i, k, c) => `<article class="card hover"><div class="ico">${(c.icons || {})[i.icon] || ''}</div><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p></article>`,
+    strow: i => `<tr${String(i.class).toLowerCase() === 'total' ? ' class="total"' : ''}><td>${esc(i.class)}</td>${['nvsp', 'vsp', 'staff', 'rte', 'total'].map(k => `<td class="num">${esc(i[k] == null || i[k] === '' ? '-' : i[k])}</td>`).join('')}</tr>`,
     step: i => `<div class="step"><small>${esc(i.when)}</small><h3>${esc(i.title)}</h3><p>${esc(i.text)}</p></div>`,
     house: (i, k) => `<div class="house ${houseCls(i.name, k)}"><b>${esc(i.name)}</b><span>House</span></div>`,
     pill: i => `<span class="pill" style="font-size:.85rem;padding:.4em 1em">${esc(i)}</span> `,

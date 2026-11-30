@@ -79,8 +79,8 @@ def build_index():
     res_x = img('img/1.jpeg', 1200, name='result-class-x-2025-26')
     res_xii = img('img/3.jpeg', 1200, name='result-class-xii-2025-26')
 
-    stats = [('1991', 'Founded under the DPS Society, New Delhi', None), ('13', 'Acres of campus', None), ('100%', 'Board pass rate, five years running', None),
-             ('4', 'Houses: Chenab, Ganges, Jhelum, Krishna', None), ('59', 'Teachers', None), ('16+', 'Clubs & activities', None)]
+    stats = [('1991', 'Founded under the DPS Society, New Delhi', None), ('13', 'Acres of campus', None), ('100%', 'Board pass rate', None),
+             ('4', 'Houses: Chenab, Ganges, Jhelum, Krishna', None), ('61', 'Teachers', None), ('29', 'Clubs & activities', None)]
     stat_html = ''.join(f'<div><b>{n}</b><span>{t}</span></div>' for n, t, _ in stats)
 
     why = [

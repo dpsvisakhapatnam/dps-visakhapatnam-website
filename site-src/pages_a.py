@@ -5,6 +5,33 @@ from data import parse_staff, staff_photo, initials
 from pages_home import days_html
 
 
+STRENGTH = [
+    ('BALVATIKA-II', 7, 2, '-', '-', 9),
+    ('BALVATIKA-III', 28, 12, '-', '-', 40),
+    ('I', 101, 81, '-', 8, 190),
+    ('II', 96, 82, 1, 1, 180),
+    ('III', 93, 89, 3, 1, 186),
+    ('IV', 106, 69, '-', '-', 175),
+    ('V', 86, 80, 1, '-', 167),
+    ('VI', 97, 78, 2, '-', 177),
+    ('VII', 66, 78, 2, '-', 146),
+    ('VIII', 80, 68, 3, '-', 151),
+    ('IX', 104, 65, '-', '-', 169),
+    ('X', 103, 52, 2, '-', 157),
+    ('XI', 22, 8, 1, '-', 31),
+    ('XII', 19, 4, '-', '-', 23),
+    ('Total', 1008, 768, 15, 10, 1801)]
+
+
+def strength_html():
+    out = []
+    for c, n, v, st, r, t in STRENGTH:
+        cls = ' class="total"' if c == 'Total' else ''
+        out.append(f'<tr{cls}><td>{esc(str(c))}</td>' + ''.join(f'<td class="num">{esc(str(x))}</td>' for x in (n, v, st, r, t)) + '</tr>')
+    return ''.join(out)
+
+
+
 def prose(html_):
     return f'<div class="prose">{html_}</div>'
 
@@ -178,8 +205,10 @@ def build_academics():
 </div></section>
 
 <section class="section alt" id="strength"><div class="wrap">
-  <div class="section-head reveal"><p class="eyebrow dark">2025-26</p><h2>Class &amp; section-wise student strength</h2></div>
-  <div style="max-width:900px" data-docimg="strength_image">{docimg('docs/STUDENT STRENGTH 2025-26.jpg', 'Student strength 2025-26')}</div>
+  <div class="section-head reveal"><p class="eyebrow dark" data-text="strength_year">2026-27</p><h2>Class-wise student strength</h2></div>
+  <div class="tbl-wrap reveal" style="max-width:820px"><table class="t strength"><caption class="sr-only">Class-wise student strength, academic year 2026-27</caption>
+    <thead><tr><th>Class</th><th class="num">NVSP</th><th class="num">VSP</th><th class="num">Staff</th><th class="num">RTE</th><th class="num">Total</th></tr></thead>
+    <tbody data-list="strength_rows" data-tpl="strow">{strength_html()}</tbody></table></div>
 </div></section>
 
 <section class="section" id="training"><div class="wrap">

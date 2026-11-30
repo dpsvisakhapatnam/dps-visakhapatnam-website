@@ -225,13 +225,12 @@ SMC = [('Shri Rahul Singh', 'Chairperson', 'Colaba, Mumbai – 400005', 'Three y
        ('Shri Pravin Srivastava', 'Member', 'Eldeco Utopia Expressway, Noida – 201301, UP', 'Three years'), ('Mrs N Bhanu', 'Pro Vice Chairperson', 'GM (HR), RINL VSP', 'Until further posting'),
        ('Shri J Rahul', 'Member', 'DGM (TA) I/c, RINL VSP', 'Until further posting'), ('Shri Ch Leela Srinivas', 'Member', 'DGM (F&A), RINL VSP', 'Until further posting'),
        ('Shri Padma Ranjan Roy', 'Member', 'Sr Manager (TA)', 'Until further posting'), ('Shri Samir Kumar Pandey', 'Secretary', 'Principal, DPS Visakhapatnam Steel Plant, Sector-VIII, Ukkunagaram, Visakhapatnam – 530032', 'Until further posting')]
-COMM = [('Redressal of Public Grievance', 'Ms K V R S Madhuri (TGT) · Mr B Mutyala Rao (Office Superintendent) · Mr T Srinivas Rao (LDC)'),
-        ('Redressal of Staff Grievances', 'Ms T Nagini (PGT) · Mr N V S V N Murthy (TGT) · Ms K V R S Madhuri (TGT)'),
-        ('Redressal of Parents’ Grievances', 'Ms A Sreedevi (TGT) · Ms P Sarada (PRT) · Ms N D Sasiprabha (PRT)'),
-        ('Redressal of Students’ Grievances', 'Ms Kavita Pandey (PGT) · Mr P Naagendra (PRT) · Ms Sridevi Vasantha Rao (PRT)'),
-        ('Internal Complaints Committee', 'Ms G S Rajyalakshmi (TGT) · Ms J X Juliana Nirmala (TGT) · Ms V Sreedevi (PRT)'),
-        ('Sexual Harassment Committee', 'Ms C B Jeevakala (TGT) · Ms Sibani Patnaik (TGT) · Mr N V S V N Murthy (TGT) · Ms Sushree Samantaray (PRT) · Mr Navin Kumar Karan (PRT)'),
-        ('Protection of Children from Sexual Offence', 'Ms Vijayalaxmi Naidu (TGT) · Ms L Maruti Devi (PRT) · Ms K V Ranganayaki (PRT) · Mr U Rama Krishna (PRT)')]
+COMM = [('Redressal of Public Grievance', 'T N Nagini · Debjani Paul · G Sandhya Rani'),
+        ('Redressal of Staff Grievances', 'V D Sasi Prabha · P Nirmala · K Muralidhar Rao'),
+        ('Redressal of Parents’ Grievances', 'V Sreedevi · P Sharda · Sagarika Satpathy'),
+        ('Redressal of Students’ Grievances', 'Kavita Pandey · K V Ranganayaki · Ravi Kommuri'),
+        ('Sexual Harassment Committee', 'P S Rajya Lakshmi · Mamata Choudary · L Girija · Vandana Pathak · V Venkata Rao'),
+        ('Protection of Children from Sexual Offence', 'N V S V N Murthy · P Jyothi Reddy · L Maruthi Devi · S Aruna · J K Nayak')]
 
 
 INFO_KV = [('Name & address', 'DELHI PUBLIC SCHOOL Visakhapatnam Steel Plant, Sector-VIII, Ukkunagaram, Visakhapatnam Steel Plant, Visakhapatnam, Andhra Pradesh – 530032'),
@@ -252,7 +251,7 @@ def school_info():
     W = lambda h: f'<div class="tbl-wrap">{h}</div>'
     return (f'<h3>School information</h3>' + W(f'<table class="t"><tbody>{t1}</tbody></table>') +
             '<h3>Members of the School Managing Committee</h3>' + W(f'<table class="t"><thead><tr><th>Sl.</th><th>Name</th><th>Post held</th><th>Address</th><th>Tenure</th></tr></thead><tbody>{t2}</tbody></table>') +
-            '<h3>Committees</h3><p>In accordance with CBSE Circular No. 19/2017 dated 12th September 2017, the following committees have been constituted:</p>' + W(f'<table class="t"><thead><tr><th>Sl.</th><th>Committee</th><th>Members</th></tr></thead><tbody>{t3}</tbody></table>') +
+            '<h3>Committees</h3><p>In accordance with the CBSE guidelines, the following committees have been re-constituted in the school (Office Order DPS VSP/2026-27/81 dated 22.06.2026):</p>' + W(f'<table class="t"><thead><tr><th>Sl.</th><th>Committee</th><th>Members</th></tr></thead><tbody>{t3}</tbody></table>') +
             '<h3>Members of PTA</h3>' + W(f'<table class="t"><thead><tr><th>Class</th><th>Member</th></tr></thead><tbody>{t4}</tbody></table>') +
             f'<p class="note">Full list with contact details: <a href="{doc("docs/PTA Members 2026-27.pdf")}" target="_blank" rel="noopener">PTA Members 2026-27 (PDF)</a>. Affiliation letter: <a href="{doc("docs/aff_doc.pdf")}" target="_blank" rel="noopener">PDF</a>.</p>')
 
