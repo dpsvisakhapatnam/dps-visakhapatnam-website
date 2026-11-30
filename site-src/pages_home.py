@@ -132,17 +132,14 @@ def build_index():
     <a href="{FEES}" target="_blank" rel="noopener"><b>Pay School Fees</b><span>Online via SBI Collect</span></a>
     <a href="{ERP}" target="_blank" rel="noopener"><b>ERP Portal</b><span>Parent &amp; student login</span></a>
     <a href="resources.html#assignments"><b>Assignments</b><span>Aug–Sep 2026-27, all classes</span></a>
-    <a href="news.html"><b>Circulars</b><span>Notices for parents</span></a>
-    <a href="resources.html#booklist"><b>Book List 2026-27</b><span>Download the PDF</span></a>
     <a href="academics.html#calendar"><b>School Calendar</b><span>Academic &amp; assessment dates</span></a>
     <a href="disclosure.html"><b>Mandatory Disclosure</b><span>As per CBSE directive</span></a>
   </div>
 </div></section>
 
 <section class="section tight" id="latest"><div class="wrap">
-  <div class="split top">
+  <div class="top">
     <div class="reveal"><p class="eyebrow dark">Latest news</p><h2 style="font-size:1.8rem">What’s happening at DPS</h2><div class="newslist" id="latestNews"><p class="note">Loading…</p></div><p><a class="btn btn-line btn-sm" href="news.html#achievements">All news →</a></p></div>
-    <div class="reveal"><p class="eyebrow dark">Circulars</p><h2 style="font-size:1.8rem">Latest circulars</h2><ul class="doclist" id="latestCirc" style="grid-template-columns:1fr"><li><span class="note">Loading…</span></li></ul><p><a class="btn btn-line btn-sm" href="news.html#circulars">All circulars →</a></p></div>
   </div>
 </div></section>
 
@@ -252,7 +249,7 @@ def build_index():
 <section class="section alt" id="resources"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">For students &amp; parents</p><h2>Everything in one place</h2></div>
   <div class="quick reveal">
-    <a href="news.html"><b>Circulars &amp; News</b><span>Notices and media</span></a>
+    <a href="news.html#achievements"><b>News &amp; Media</b><span>Achievements and media</span></a>
     <a href="resources.html#syllabus"><b>Syllabus Breakup</b><span>Class-wise PDFs</span></a>
     <a href="resources.html#magazine"><b>School Magazine</b><span>Aurora Australis</span></a>
     <a href="resources.html#careers"><b>Careers</b><span>Join our team</span></a>

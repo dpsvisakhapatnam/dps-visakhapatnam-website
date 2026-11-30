@@ -75,6 +75,7 @@ NAV = [
         ('News & Circulars', 'news.html', 'Notices and media'),
         ('Resources & Downloads', 'resources.html', 'Assignments, syllabus, book list'),
         ('Assignments', 'resources.html#assignments', 'Class-wise PDFs'),
+        ('Book List', 'resources.html#booklist', 'Class-wise book list'),
         ('Magazine', 'resources.html#magazine', 'Aurora Australis'),
         ('Careers', 'resources.html#careers', 'Join our team'),
     ]),
@@ -89,7 +90,6 @@ NAV = [
 TICKER = [
     ('Assignments Aug–Sep 2026-27 now available', 'resources.html#assignments'),
     ('Fee structure 2026-27', 'admissions.html#fees'),
-    ('Book list 2026-27', 'resources.html#booklist'),
     ('School calendar 2026-27', 'academics.html#calendar'),
     ('Careers360: India’s Best Schools 2026 — AAA+', 'index.html#recognition'),
     ('RIDS recognition 2026–2029 by the British Council', 'campus.html#rids'),
