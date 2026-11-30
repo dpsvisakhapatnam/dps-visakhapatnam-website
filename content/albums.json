@@ -1,97 +1,61 @@
 {
   "items": [
     {
-      "title": "Anti Cracker Rally",
-      "year": "2018-19",
+      "title": "Grandparents’ Day",
+      "year": "",
       "photos": [
-        "assets/img/album-anticrackerrally-1.jpg",
-        "assets/img/album-anticrackerrally-2.jpg",
-        "assets/img/album-anticrackerrally-3.jpg"
+        "uploads/events/grandparents-day-1.jpg",
+        "uploads/events/grandparents-day-2.jpg"
       ]
     },
     {
-      "title": "Capacity Building Programme",
-      "year": "2018-19",
+      "title": "Annual Award Function & Investiture Ceremony",
+      "year": "",
       "photos": [
-        "assets/img/album-capacitybuildingprogramme-1.jpg",
-        "assets/img/album-capacitybuildingprogramme-2.jpg",
-        "assets/img/album-capacitybuildingprogramme-3.jpg"
+        "uploads/events/annual-awards-investiture-1.jpg",
+        "uploads/events/annual-awards-investiture-2.jpg",
+        "uploads/events/annual-awards-investiture-3.jpg",
+        "uploads/events/annual-awards-investiture-4.jpg",
+        "uploads/events/annual-awards-investiture-5.jpg",
+        "uploads/events/annual-awards-investiture-6.jpg",
+        "uploads/events/annual-awards-investiture-7.jpg",
+        "uploads/events/annual-awards-investiture-8.jpg"
       ]
     },
     {
-      "title": "Exhibition",
-      "year": "2018-19",
+      "title": "Cultural performances",
+      "year": "",
       "photos": [
-        "assets/img/album-exhibition-1.jpg",
-        "assets/img/album-exhibition-2.jpg",
-        "assets/img/album-exhibition-3.jpg",
-        "assets/img/album-exhibition-4.jpg"
+        "uploads/events/cultural-performances-1.jpg",
+        "uploads/events/cultural-performances-2.jpg",
+        "uploads/events/cultural-performances-3.jpg",
+        "uploads/events/cultural-performances-4.jpg",
+        "uploads/events/cultural-performances-5.jpg",
+        "uploads/events/cultural-performances-6.jpg",
+        "uploads/events/cultural-performances-7.jpg",
+        "uploads/events/cultural-performances-8.jpg",
+        "uploads/events/cultural-performances-9.jpg",
+        "uploads/events/cultural-performances-10.jpg",
+        "uploads/events/cultural-performances-11.jpg"
       ]
     },
     {
-      "title": "Gandhi Jayanti",
-      "year": "2018-19",
+      "title": "Around the school",
+      "year": "",
       "photos": [
-        "assets/img/album-gandhijayanti-1.jpg",
-        "assets/img/album-gandhijayanti-2.jpg"
-      ]
-    },
-    {
-      "title": "Inter House Dance",
-      "year": "2018-19",
-      "photos": [
-        "assets/img/album-ihd-1.jpg",
-        "assets/img/album-ihd-2.jpg",
-        "assets/img/album-ihd-3.jpg",
-        "assets/img/album-ihd-4.jpg"
-      ]
-    },
-    {
-      "title": "Investiture Ceremony",
-      "year": "2018-19",
-      "photos": [
-        "assets/img/album-investiture-1.jpg",
-        "assets/img/album-investiture-2.jpg",
-        "assets/img/album-investiture-3.jpg"
-      ]
-    },
-    {
-      "title": "Republic Day Ceremony",
-      "year": "2018-19",
-      "photos": [
-        "assets/img/album-republicday-1.jpg",
-        "assets/img/album-republicday-2.jpg"
-      ]
-    },
-    {
-      "title": "Sankranti Celebrations",
-      "year": "2018-19",
-      "photos": [
-        "assets/img/album-sankranti-1.jpg",
-        "assets/img/album-sankranti-2.jpg",
-        "assets/img/album-sankranti-3.jpg",
-        "assets/img/album-sankranti-4.jpg"
-      ]
-    },
-    {
-      "title": "Sports Day Celebrations",
-      "year": "2018-19",
-      "photos": [
-        "assets/img/album-sportsday-1.jpg",
-        "assets/img/album-sportsday-2.jpg",
-        "assets/img/album-sportsday-3.jpg",
-        "assets/img/album-sportsday-4.jpg",
-        "assets/img/album-sportsday-5.jpg",
-        "assets/img/album-sportsday-6.jpg"
-      ]
-    },
-    {
-      "title": "Swaranjali Inter DPS Competitions",
-      "year": "2018-19",
-      "photos": [
-        "assets/img/album-swaranjali-1.jpg",
-        "assets/img/album-swaranjali-2.jpg",
-        "assets/img/album-swaranjali-3.jpg"
+        "uploads/events/around-the-school-1.jpg",
+        "uploads/events/around-the-school-2.jpg",
+        "uploads/events/around-the-school-3.jpg",
+        "uploads/events/around-the-school-4.jpg",
+        "uploads/events/around-the-school-5.jpg",
+        "uploads/events/around-the-school-6.jpg",
+        "uploads/events/around-the-school-7.jpg",
+        "uploads/events/around-the-school-8.jpg",
+        "uploads/events/around-the-school-9.jpg",
+        "uploads/events/around-the-school-10.jpg",
+        "uploads/events/around-the-school-11.jpg",
+        "uploads/events/around-the-school-12.jpg",
+        "uploads/events/around-the-school-13.jpg"
       ]
     }
   ]

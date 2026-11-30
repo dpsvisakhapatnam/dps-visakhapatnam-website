@@ -4,6 +4,19 @@ from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, E
 from pages_a import prose, docimg
 from pages_home import GAL, gallery_html
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+# Old 2018-19 album folders: only used by seed.py to create content/albums.json when that file is missing.
+ALBUMS = [('AntiCrackerRally', 'Anti Cracker Rally'), ('CapacityBuildingProgramme', 'Capacity Building Programme'), ('Exhibition', 'Exhibition'), ('GandhiJayanti', 'Gandhi Jayanti'),
+          ('IHD', 'Inter House Dance'), ('Investiture', 'Investiture Ceremony'), ('RepublicDay', 'Republic Day Ceremony'), ('Sankranti', 'Sankranti Celebrations'),
+          ('SportsDay', 'Sports Day Celebrations'), ('Swaranjali', 'Swaranjali Inter DPS Competitions')]
+EXTRA_GAL = [('ceremony', 'Investiture Ceremony', 'g8', 'Chief guests present a memento at the Investiture Ceremony', False),
+             ('culture', 'Annual celebrations', 'g6', 'Performers in colourful traditional costume', False),
+             ('culture', 'Grandparents’ Day', 'g11', 'Children in pastel outfits on stage', False),
+             ('ceremony', 'Scholar Badge presentation', 'g15', 'Students in blazers on the field', False),
+             ('ceremony', 'Pedda Panduga Celebrations', 'g20', 'Guests receive mementos on stage', False),
+             ('ceremony', 'Workshop', 'g2', 'A speaker addresses a gathering in the hall', False)]
+
 REG = 'https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/registration/'
 REC = 'https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/Recruitment/'
 
@@ -74,28 +87,22 @@ def build_campus():
 
 
 # ---------------------------------------------------------------- GALLERY
-ALBUMS = [('AntiCrackerRally', 'Anti Cracker Rally'), ('CapacityBuildingProgramme', 'Capacity Building Programme'), ('Exhibition', 'Exhibition'), ('GandhiJayanti', 'Gandhi Jayanti'),
-          ('IHD', 'Inter House Dance'), ('Investiture', 'Investiture Ceremony'), ('RepublicDay', 'Republic Day Ceremony'), ('Sankranti', 'Sankranti Celebrations'),
-          ('SportsDay', 'Sports Day Celebrations'), ('Swaranjali', 'Swaranjali Inter DPS Competitions')]
-EXTRA_GAL = [('ceremony', 'Investiture Ceremony', 'g8', 'Chief guests present a memento at the Investiture Ceremony', False),
-             ('culture', 'Annual celebrations', 'g6', 'Performers in colourful traditional costume', False),
-             ('culture', 'Grandparents’ Day', 'g11', 'Children in pastel outfits on stage', False),
-             ('ceremony', 'Scholar Badge presentation', 'g15', 'Students in blazers on the field', False),
-             ('ceremony', 'Pedda Panduga Celebrations', 'g20', 'Guests receive mementos on stage', False),
-             ('ceremony', 'Workshop', 'g2', 'A speaker addresses a gathering in the hall', False)]
-
 
 def build_gallery():
+    # Event albums come from content/albums.json (the same file the school edits in the admin).
     albums, data = [], {}
-    for d, name in ALBUMS:
-        folder = os.path.join(ORIG, 'pages', 'photogallery', d, 'images')
-        files = sorted([f for f in os.listdir(folder) if f.endswith('.jpg')], key=lambda x: int(x.split('.')[0])) if os.path.isdir(folder) else []
-        urls = [img(f'pages/photogallery/{d}/images/{f}', 1400, name=f'album-{d.lower()}-{f.split(".")[0]}') for f in files]
-        if not urls:
+    try:
+        album_items = json.load(open(os.path.join(ROOT, 'content', 'albums.json'), encoding='utf8')).get('items', [])
+    except (OSError, ValueError):
+        album_items = []
+    for k, al in enumerate(album_items):
+        photos = [p for p in al.get('photos', []) if p]
+        if not photos:
             continue
-        cover = thumb(f'pages/photogallery/{d}/images/{files[0]}', 520, name=f'album-{d.lower()}-{files[0].split(".")[0]}')
-        data[d] = [dict(src=u, cap=name) for u in urls]
-        albums.append(f'<button class="album" data-album="{d}"><img src="{cover}" alt="{esc(name)}" loading="lazy"><div><b>{esc(name)}</b><span>{len(urls)} photos · 2018-19</span></div></button>')
+        name, year = al.get('title', ''), al.get('year', '')
+        data[k] = [dict(src=p, cap=name) for p in photos]
+        meta = f"{len(photos)} photo{'' if len(photos) == 1 else 's'}" + (f' · {esc(year)}' if year else '')
+        albums.append(f'<button class="album" data-album="{k}"><img src="{photos[0]}" alt="{esc(name)}" loading="lazy" decoding="async"><div><b>{esc(name)}</b><span>{meta}</span></div></button>')
     all_items = GAL + EXTRA_GAL
     body = hero_page('Photo Gallery', 'Celebrations, competitions and everyday moments from DPS Visakhapatnam.') + subnav([('latest', 'Latest activities'), ('albums', 'Event albums')]) + f'''
 <section class="section" id="latest"><div class="wrap">
@@ -104,7 +111,7 @@ def build_gallery():
   <div class="gallery" id="gallery">{gallery_html(all_items)}</div>
 </div></section>
 <section class="section alt" id="albums"><div class="wrap">
-  <div class="section-head reveal"><p class="eyebrow dark">Events in 2018-19</p><h2>Event albums</h2><p>Tap an album to browse its photos.</p></div>
+  <div class="section-head reveal"><p class="eyebrow dark">Recent events</p><h2>Event albums</h2><p>Tap an album to browse its photos.</p></div>
   <div class="albums" id="albumsList">{''.join(albums)}</div>
 </div></section>
 <script type="application/json" id="albumData">{json.dumps(data)}</script>'''
