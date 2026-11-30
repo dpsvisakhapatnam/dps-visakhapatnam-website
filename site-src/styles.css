@@ -300,6 +300,16 @@ table.t{width:100%;border-collapse:collapse;font-size:.93rem}
 .t td.num,.t th.num{text-align:right;font-variant-numeric:tabular-nums}
 .t tr.total td{font-weight:700;background:var(--green-3);border-top:2px solid var(--green)}
 .t.strength td:first-child{font-weight:600}
+/* board-result tables: compact, centred figures, headings that wrap instead of forcing a sideways scroll */
+.t.boardtbl{width:100%;min-width:640px}
+.t.boardtbl thead th{white-space:normal;text-align:center;vertical-align:bottom;line-height:1.25;font-size:.7rem;padding:12px 10px;position:static}
+.t.boardtbl td{text-align:center;vertical-align:middle;padding:12px 10px;font-variant-numeric:tabular-nums}
+.t.boardtbl th:first-child,.t.boardtbl td:first-child{width:3.2rem;padding-left:14px}
+.t.boardtbl td:nth-child(2){white-space:nowrap;font-weight:600}
+.t.boardtbl th:last-child,.t.boardtbl td:last-child{text-align:left}
+.t.boardtbl tbody tr:last-child td{border-bottom:0}
+.tbl-wrap+h4,.tbl-wrap+h3{margin-top:32px}
+@media(max-width:700px){.t.boardtbl{min-width:600px}.t.boardtbl thead th{font-size:.66rem;padding:10px 7px}.t.boardtbl td{padding:11px 7px;font-size:.9rem}}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:560px){.t.strength th,.t.strength td{padding:10px 6px;font-size:.86rem}.t.strength thead th{font-size:.68rem;letter-spacing:.02em}.t.strength th:first-child,.t.strength td:first-child{padding-left:10px}.t.strength td:first-child{white-space:nowrap}}
 .t .sub td{background:var(--green-3);font-weight:600;color:var(--green)}

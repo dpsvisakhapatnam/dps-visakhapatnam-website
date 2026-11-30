@@ -112,7 +112,7 @@
   });
 
   /* mandatory public disclosure */
-  const table = (heads, rows, numCols = []) => `<div class="tbl-wrap"><table class="t"><thead><tr>${heads.map((h, i) => `<th${numCols.includes(i) ? ' class="num"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+  const table = (heads, rows, numCols = [], cls = '') => `<div class="tbl-wrap"><table class="t${cls ? ' ' + cls : ''}"><thead><tr>${heads.map((h, i) => `<th${numCols.includes(i) ? ' class="num"' : ''}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
   const tr = cells => `<tr>${cells.map(c => `<td>${c}</td>`).join('')}</tr>`;
   const kvRows = (a, withNo) => (a || []).map((r, i) => tr((withNo ? [i + 1 + '.'] : []).concat([`<b>${esc(r.item)}</b>`, esc(r.detail)]))).join('');
   const docCell = r => r.file ? `<a href="${encodeURI(rel(r.file))}" target="_blank" rel="noopener">Click here to view</a>` : esc(r.note || 'N.A.');
@@ -123,8 +123,8 @@
       `<h3 id="mpd-a">A. General Information</h3>${table(['Sl. No.', 'Information', 'Details'], kvRows(d.general, true))}` +
       `<h3 id="mpd-b">B. Documents and Information</h3>${table(['Sl. No.', 'Documents / Information', 'Upload Documents'], docRows(d.documents))}` +
       `<h3 id="mpd-c">C. Result and Academics</h3>${table(['Sl. No.', 'Documents / Information', 'Upload Documents'], docRows(d.academics_docs))}` +
-      `<h4>Result Class: X</h4>${table(['Sl. No.', 'Year', 'No. of Registered Students', 'No. of Students Passed', 'Pass Percentage', 'Class Average', 'Total No. of Distinctions', 'Distinction Ratio', 'Remarks'], (d.results_x || []).map((r, i) => tr([i + 1 + '.', r.year, r.registered, r.passed, r.percent, r.average, r.distinctions, r.ratio, r.remarks].map(esc))).join(''))}` +
-      `<h4>Result Class: XII</h4>${table(['Sl. No.', 'Year', 'No. of Registered Students', 'No. of Students Passed', 'Pass Percentage', 'Remarks'], (d.results_xii || []).map((r, i) => tr([i + 1 + '.', r.year, r.registered, r.passed, r.percent, r.remarks].map(esc))).join(''))}` +
+      `<h4>Result Class: X</h4>${table(['Sl. No.', 'Year', 'No. of Registered Students', 'No. of Students Passed', 'Pass Percentage', 'Class Average', 'Total No. of Distinctions', 'Distinction Ratio', 'Remarks'], (d.results_x || []).map((r, i) => tr([i + 1 + '.', r.year, r.registered, r.passed, r.percent, r.average, r.distinctions, r.ratio, r.remarks].map(esc))).join(''), [], 'boardtbl')}` +
+      `<h4>Result Class: XII</h4>${table(['Sl. No.', 'Year', 'No. of Registered Students', 'No. of Students Passed', 'Pass Percentage', 'Remarks'], (d.results_xii || []).map((r, i) => tr([i + 1 + '.', r.year, r.registered, r.passed, r.percent, r.remarks].map(esc))).join(''), [], 'boardtbl')}` +
       `<h3 id="mpd-d">D. Staff (Teaching)</h3>${table(['Sl. No.', 'Information', 'Details'], kvRows(d.staff, true))}` +
       `<h3 id="mpd-e">E. School Infrastructure</h3>${table(['Sl. No.', 'Information', 'Details'], kvRows(d.infrastructure, true))}`;
     if ($('#schoolInfoDyn')) $('#schoolInfoDyn').innerHTML = `<h3>School information</h3>${table(['Item', 'Details'], kvRows(d.school_info, false))}` +
