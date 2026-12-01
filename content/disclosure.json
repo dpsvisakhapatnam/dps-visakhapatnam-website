@@ -1,6 +1,68 @@
 {
-  "title": "Appendix-IX",
-  "subtitle": "Mandatory Public Disclosure as per CBSE directive",
+  "staff": [
+    {
+      "item": "Principal",
+      "detail": "Shri Samir Kumar Pandey"
+    },
+    {
+      "item": "Total No. of Teachers",
+      "detail": "59"
+    },
+    {
+      "item": "   * PGT",
+      "detail": "3"
+    },
+    {
+      "item": "   * TGT",
+      "detail": "5"
+    },
+    {
+      "item": "   * PRT",
+      "detail": "35"
+    },
+    {
+      "item": "Teachers Section Ratio",
+      "detail": "1.4"
+    },
+    {
+      "item": "Details of Special Educator",
+      "detail": "Smt P Nirmala"
+    },
+    {
+      "item": "Details of Counsellor and Wellness Teacher",
+      "detail": "Smt K V Ranganayaki"
+    }
+  ],
+  "infrastructure": [
+    {
+      "item": "Total Campus Area of the School (in square mtrs)",
+      "detail": "52609 Sq.Mtrs"
+    },
+    {
+      "item": "No. and size of the Class Rooms (in square mtrs)",
+      "detail": "No.-63, Area-107.02 Sq.Mtrs"
+    },
+    {
+      "item": "No. and size of the Laboratories including the Computer Labs (in square mtrs)",
+      "detail": "No.-5, Area-98.11 Sq.Mtrs"
+    },
+    {
+      "item": "Internet Facility (Yes / No)",
+      "detail": "Yes"
+    },
+    {
+      "item": "No. of Girls Toilets",
+      "detail": "5"
+    },
+    {
+      "item": "No. of Boys Toilets",
+      "detail": "7"
+    },
+    {
+      "item": "Link of YouTube video of the inspection of school covering the infrastructure of the school",
+      "detail": "N.A."
+    }
+  ],
   "general": [
     {
       "item": "Name of the School",
@@ -31,40 +93,63 @@
       "detail": "0891 2510686, 0891 2886880"
     }
   ],
-  "documents": [
+  "smc": [
     {
-      "item": "Copies of affiliation / upgradation letter and recent extension of affiliation, if any",
-      "file": "docs/affiliation-certificate.pdf"
+      "name": "Shri Rahul Singh",
+      "post": "Chairperson",
+      "address": "Colaba, Mumbai – 400005",
+      "tenure": "Three years"
     },
     {
-      "item": "Copies of societies / trust / company registration / renewal certificate, as applicable",
-      "file": "docs/sesu-rc.pdf"
+      "name": "Dr (Mrs) Malini Vijay Shankar",
+      "post": "Vice Chairperson",
+      "address": "Uthadi, Chennai – 600119",
+      "tenure": "Three years"
     },
     {
-      "item": "Copy of No Objection Certificate (NOC) issued, if applicable, by the State Govt. / UT",
-      "file": "docs/noc-scaned-copy.pdf"
+      "name": "Shri Shantanu Consul",
+      "post": "Member",
+      "address": "BTM 2nd Stage, Bangalore – 560076",
+      "tenure": "Three years"
     },
     {
-      "item": "Copies of Recognition Certificate under RTE Act, 2009, and its renewal if applicable",
-      "note": "N.A."
+      "name": "Shri Rakesh Kacker",
+      "post": "Member",
+      "address": "Defence Colony, New Delhi – 110024",
+      "tenure": "Three years"
     },
     {
-      "item": "Copy of Valid Building Safety Certificate as per the National Building Code",
-      "file": "docs/building-safety.pdf"
+      "name": "Shri Pravin Srivastava",
+      "post": "Member",
+      "address": "Eldeco Utopia Expressway, Noida – 201301, UP",
+      "tenure": "Three years"
     },
     {
-      "item": "Copy of Valid Fire Safety Certificate issued by the Competent Authority",
-      "file": "docs/fire-safety1.pdf"
+      "name": "Mrs N Bhanu",
+      "post": "Pro Vice Chairperson",
+      "address": "GM (HR), RINL VSP",
+      "tenure": "Until further posting"
     },
     {
-      "item": "Copy of the DEO Certificate Submitted by the School for Affiliation / Upgradation / Extension of Affiliation or Self Certification by School",
-      "file": "docs/school-affidivit.pdf"
+      "name": "Shri Ch Leela Srinivas",
+      "post": "Member",
+      "address": "GM (F&A), RINL VSP",
+      "tenure": "Until further posting"
     },
     {
-      "item": "Copies of valid Water, Health and Sanitation Certificates",
-      "file": "docs/water-health-and-sanitation-cert.pdf"
+      "name": "Shri Padma Ranjan Roy",
+      "post": "Member",
+      "address": "Sr Manager (Sinter Plant)",
+      "tenure": "Until further posting"
+    },
+    {
+      "name": "Shri Samir Kumar Pandey",
+      "post": "Secretary",
+      "address": "Principal, DPS Visakhapatnam Steel Plant, Sector-VIII, Ukkunagaram, Visakhapatnam – 530032",
+      "tenure": "Until further posting"
     }
   ],
+  "affiliation_file": "docs/aff-doc.pdf",
   "academics_docs": [
     {
       "item": "Fee Structure of the School",
@@ -176,68 +261,66 @@
       "remarks": "----"
     }
   ],
-  "staff": [
+  "committees": [
     {
-      "item": "Principal",
-      "detail": "Shri Samir Kumar Pandey"
+      "committee": "Redressal of Public Grievance",
+      "members": "T N Nagini · Debjani Paul · G Sandhya Rani"
     },
     {
-      "item": "Total No. of Teachers",
-      "detail": "59"
+      "committee": "Redressal of Staff Grievances",
+      "members": "V D Sasi Prabha · P Nirmala · K Muralidhar Rao"
     },
     {
-      "item": "   * PGT",
-      "detail": "1"
+      "committee": "Redressal of Parents’ Grievances",
+      "members": "V Sreedevi · P Sharda · Sagarika Satpathy"
     },
     {
-      "item": "   * TGT",
-      "detail": "7"
+      "committee": "Redressal of Students’ Grievances",
+      "members": "Kavita Pandey · K V Ranganayaki · Ravi Kommuri"
     },
     {
-      "item": "   * PRT",
-      "detail": "30"
+      "committee": "Sexual Harassment Committee",
+      "members": "P S Rajya Lakshmi · Mamata Choudary · L Girija · Vandana Pathak · V Venkata Rao"
     },
     {
-      "item": "Teachers Section Ratio",
-      "detail": "1.4"
-    },
-    {
-      "item": "Details of Special Educator",
-      "detail": "Smt P Nirmala"
-    },
-    {
-      "item": "Details of Counsellor and Wellness Teacher",
-      "detail": "Smt K V Ranganayaki"
+      "committee": "Protection of Children from Sexual Offence",
+      "members": "N V S V N Murthy · P Jyothi Reddy · L Maruthi Devi · S Aruna · J K Nayak"
     }
   ],
-  "infrastructure": [
+  "subtitle": "Mandatory Public Disclosure as per CBSE directive",
+  "title": "Appendix-IX",
+  "documents": [
     {
-      "item": "Total Campus Area of the School (in square mtrs)",
-      "detail": "52609 Sq.Mtrs"
+      "item": "Copies of affiliation / upgradation letter and recent extension of affiliation, if any",
+      "file": "docs/affiliation-certificate.pdf"
     },
     {
-      "item": "No. and size of the Class Rooms (in square mtrs)",
-      "detail": "No.-63, Area-107.02 Sq.Mtrs"
+      "item": "Copies of societies / trust / company registration / renewal certificate, as applicable",
+      "file": "docs/sesu-rc.pdf"
     },
     {
-      "item": "No. and size of the Laboratories including the Computer Labs (in square mtrs)",
-      "detail": "No.-5, Area-98.11 Sq.Mtrs"
+      "item": "Copy of No Objection Certificate (NOC) issued, if applicable, by the State Govt. / UT",
+      "file": "docs/noc-scaned-copy.pdf"
     },
     {
-      "item": "Internet Facility (Yes / No)",
-      "detail": "Yes"
+      "item": "Copies of Recognition Certificate under RTE Act, 2009, and its renewal if applicable",
+      "note": "N.A."
     },
     {
-      "item": "No. of Girls Toilets",
-      "detail": "5"
+      "item": "Copy of Valid Building Safety Certificate as per the National Building Code",
+      "file": "docs/building-safety.pdf"
     },
     {
-      "item": "No. of Boys Toilets",
-      "detail": "7"
+      "item": "Copy of Valid Fire Safety Certificate issued by the Competent Authority",
+      "file": "docs/fire-safety1.pdf"
     },
     {
-      "item": "Link of YouTube video of the inspection of school covering the infrastructure of the school",
-      "detail": "N.A."
+      "item": "Copy of the DEO Certificate Submitted by the School for Affiliation / Upgradation / Extension of Affiliation or Self Certification by School",
+      "file": "docs/school-affidivit.pdf"
+    },
+    {
+      "item": "Copies of valid Water, Health and Sanitation Certificates",
+      "file": "docs/water-health-and-sanitation-cert.pdf"
     }
   ],
   "school_info": [
@@ -275,102 +358,14 @@
     },
     {
       "item": "Manager / Principal",
-      "detail": "Shri Samir Kumar Pandey, Principal · dpsvisakhapatnam@gmail.com · +91 94931 93753"
+      "detail": "Shri Samir Kumar Pandey, Principal · dpsvisakhapatnam@gmail.com "
     },
     {
       "item": "Grievance / Redressal Officer",
-      "detail": "Smt. Kavita Pandey, Delhi Public School, Visakhapatnam Steel Plant · +91 94251 80099 · kavitapandeydps@gmail.com"
-    }
-  ],
-  "smc": [
-    {
-      "name": "Shri Rahul Singh",
-      "post": "Chairperson",
-      "address": "Colaba, Mumbai – 400005",
-      "tenure": "Three years"
-    },
-    {
-      "name": "Dr (Mrs) Malini Vijay Shankar",
-      "post": "Vice Chairperson",
-      "address": "Uthadi, Chennai – 600119",
-      "tenure": "Three years"
-    },
-    {
-      "name": "Shri Shantanu Consul",
-      "post": "Member",
-      "address": "BTM 2nd Stage, Bangalore – 560076",
-      "tenure": "Three years"
-    },
-    {
-      "name": "Shri Rakesh Kacker",
-      "post": "Member",
-      "address": "Defence Colony, New Delhi – 110024",
-      "tenure": "Three years"
-    },
-    {
-      "name": "Shri Pravin Srivastava",
-      "post": "Member",
-      "address": "Eldeco Utopia Expressway, Noida – 201301, UP",
-      "tenure": "Three years"
-    },
-    {
-      "name": "Mrs N Bhanu",
-      "post": "Pro Vice Chairperson",
-      "address": "GM (HR), RINL VSP",
-      "tenure": "Until further posting"
-    },
-    {
-      "name": "Shri J Rahul",
-      "post": "Member",
-      "address": "DGM (TA) I/c, RINL VSP",
-      "tenure": "Until further posting"
-    },
-    {
-      "name": "Shri Ch Leela Srinivas",
-      "post": "Member",
-      "address": "DGM (F&A), RINL VSP",
-      "tenure": "Until further posting"
-    },
-    {
-      "name": "Shri Padma Ranjan Roy",
-      "post": "Member",
-      "address": "Sr Manager (TA)",
-      "tenure": "Until further posting"
-    },
-    {
-      "name": "Shri Samir Kumar Pandey",
-      "post": "Secretary",
-      "address": "Principal, DPS Visakhapatnam Steel Plant, Sector-VIII, Ukkunagaram, Visakhapatnam – 530032",
-      "tenure": "Until further posting"
+      "detail": "Smt. Kavita Pandey, Delhi Public School, Visakhapatnam Steel Plant  kavitapandeydps@gmail.com"
     }
   ],
   "committees_note": "In accordance with the CBSE guidelines, the following committees have been re-constituted in the school (Office Order DPS VSP/2026-27/81 dated 22.06.2026):",
-  "committees": [
-    {
-      "committee": "Redressal of Public Grievance",
-      "members": "T N Nagini · Debjani Paul · G Sandhya Rani"
-    },
-    {
-      "committee": "Redressal of Staff Grievances",
-      "members": "V D Sasi Prabha · P Nirmala · K Muralidhar Rao"
-    },
-    {
-      "committee": "Redressal of Parents’ Grievances",
-      "members": "V Sreedevi · P Sharda · Sagarika Satpathy"
-    },
-    {
-      "committee": "Redressal of Students’ Grievances",
-      "members": "Kavita Pandey · K V Ranganayaki · Ravi Kommuri"
-    },
-    {
-      "committee": "Sexual Harassment Committee",
-      "members": "P S Rajya Lakshmi · Mamata Choudary · L Girija · Vandana Pathak · V Venkata Rao"
-    },
-    {
-      "committee": "Protection of Children from Sexual Offence",
-      "members": "N V S V N Murthy · P Jyothi Reddy · L Maruthi Devi · S Aruna · J K Nayak"
-    }
-  ],
   "pta": [
     {
       "class": "Balvatika – II",
@@ -429,6 +424,5 @@
       "name": "G Usha"
     }
   ],
-  "pta_file": "docs/pta-members-2026-27.pdf",
-  "affiliation_file": "docs/aff-doc.pdf"
+  "pta_file": "docs/pta-members-2026-27.pdf"
 }
