@@ -34,32 +34,32 @@
     {
       "name": "Ms Namita Pradhan",
       "role": "Hony. Treasurer, DPS Society",
-      "photo": "assets/img/img-ms-namita-pradhan-360.jpg"
-    },
-    {
-      "name": "Dr Usha K Luthra",
-      "role": "Member, DPS Society",
-      "photo": "assets/img/img-dr-usha-k-luthra-360.jpg"
-    },
-    {
-      "name": "Shri Ravi Vira Gupta",
-      "role": "Member, DPS Society",
-      "photo": "assets/img/img-shri-ravi-vira-gupta-360.jpg"
-    },
-    {
-      "name": "Shri Rahul Singh",
-      "role": "Member, DPS Society",
-      "photo": "assets/img/img-shri-rahul-singh-360.jpg"
-    },
-    {
-      "name": "Dr Kiran Datar",
-      "role": "Member, DPS Society",
-      "photo": "assets/img/img-dr-kiran-datar-360.jpg"
+      "photo": "/uploads/namita.jpg"
     },
     {
       "name": "Ms Vrinda Sarup",
       "role": "Member, DPS Society",
-      "photo": "assets/img/img-ms-vrinda-sarup-360.jpg"
+      "photo": "/uploads/vrinda.jpg"
+    },
+    {
+      "name": "Shri Rahul Singh",
+      "role": "Member, DPS Society",
+      "photo": "/uploads/rahul.jpg"
+    },
+    {
+      "name": "Shri Kaushik Dutta",
+      "role": "Member, DPS Society",
+      "photo": "/uploads/kaushik.jpg"
+    },
+    {
+      "name": "Ms Shovana Narayan",
+      "role": "Member, DPS Society",
+      "photo": "/uploads/shovana.jpg"
+    },
+    {
+      "name": "Dr. Harsh Mahajan",
+      "role": "Member, DPS Society ",
+      "photo": "/uploads/harsha.jpg"
     }
   ],
   "mc": [
