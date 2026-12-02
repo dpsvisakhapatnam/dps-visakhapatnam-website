@@ -128,17 +128,8 @@ def build_news():
     dl = img('img/mag-3.png', 600, fmt='png', name='award-digital-learning')
     uc = img('img/mag-5.png', 600, fmt='png', name='award-unified-council')
     rids = img('img/RIDS.jpeg', 1200, name='rids-2026-2029')
-    circ = [('Circulars for Parents', 'docs/Circulars_for_Parents.pdf'), ('Circulars for Parents — Class VIII', 'docs/Circulars_for_Parents_VIII.pdf'), ('Circulars for Parents of Classes VI & VII', 'docs/Circulars_for_Parents_of_VI_and_VII.pdf'),
-            ('Circular for Classes Nursery to II', 'docs/CIRCULAR_FOR_CLASSES_NUR_to_II.pdf'), ('Consent Form 2021-22', 'docs/Consent Form 2021-22.pdf'), ('CBSE notification regarding Class X & XII board exams', 'docs/CBSE CE Notification.pdf'), ('Notification', 'docs/Notification.pdf')]
-    cl = ''.join(f'<li><a href="{doc(r)}" target="_blank" rel="noopener"><span class="ft">PDF</span><span><b>{esc(t)}</b><small>PDF · {size_of(doc(r))}</small></span></a></li>' for t, r in circ)
     aw = lambda src, big, cap, t, s: f'<button class="award" data-zoom="{big}" data-cap="{esc(cap)}"><img src="{src}" alt="{esc(cap)}" loading="lazy"><b>{t}</b><span>{s}</span></button>'
-    body = hero_page('News & Circulars', 'Notices for parents, achievements by the school and its children, and DPS in the news.') + subnav([('circulars', 'Circulars'), ('achievements', 'Achievements'), ('news', 'DPS in News')]) + f'''
-<section class="section" id="circulars"><div class="wrap">
-  <div class="section-head reveal"><p class="eyebrow dark">Important information to parents and students</p><h2>Circulars</h2><p>Current notices are shared through the school ERP portal and the notice board. Earlier circulars are archived here.</p>
-    <p><a class="btn btn-green" href="{ERP}" target="_blank" rel="noopener">Open ERP portal</a></p></div>
-  <h3 class="reveal">Circular archive</h3><ul class="doclist" id="circularList">{cl}</ul>
-</div></section>
-
+    body = hero_page('News & Media', 'Achievements by the school and its children, and DPS in the news.') + subnav([('achievements', 'Achievements'), ('news', 'DPS in News')]) + f'''
 <section class="section alt" id="achievements"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">Academic year 2025-26</p><h2>Achievements by school and children</h2></div>
   <div class="newsgrid" id="newsList" style="margin-bottom:40px"></div>
@@ -159,7 +150,7 @@ def build_news():
   <div class="section-head reveal"><p class="eyebrow dark">Print &amp; electronic media</p><h2>DPS in the news</h2><p>Important activities covered by print and electronic media will appear here. Follow the school’s Facebook page for the latest updates.</p>
     <p><a class="btn btn-line" href="https://www.facebook.com/profile.php?id=100074407933164" target="_blank" rel="noopener">DPS on Facebook →</a></p></div>
 </div></section>'''
-    return page('news.html', 'News & Circulars', 'Circulars, achievements, awards and news from Delhi Public School Visakhapatnam.', 'Updates', body)
+    return page('news.html', 'News & Media', 'Achievements, awards and news from Delhi Public School Visakhapatnam.', 'Updates', body)
 
 
 # ---------------------------------------------------------------- RESOURCES

@@ -43,27 +43,6 @@ collections:
               - { label: "Message", name: text, widget: string }
               - { label: "Link", name: link, widget: string, required: false, hint: "A page like news.html or resources.html#assignments, or a full web address starting with https://" }
 
-  - name: circulars
-    label: "📄 Circulars"
-    description: "Notices for parents and students. Newest dated circular shows first."
-    files:
-      - name: circulars
-        label: "All circulars"
-        file: content/circulars.json
-        format: json
-        fields:
-          - label: "Circulars"
-            label_singular: "circular"
-            name: items
-            widget: list
-            summary: "{{fields.date}} · {{fields.title}}"
-            hint: "Click “Add circular”, type a title, pick the date and upload the PDF."
-            add_to_top: true
-            fields:
-              - { label: "Title", name: title, widget: string }
-              - { label: "Date", name: date, widget: datetime, date_format: "DD MMM YYYY", time_format: false, format: "YYYY-MM-DD", required: false }
-              - { label: "PDF or image file", name: file, widget: file }
-
   - name: school_documents
     label: "📚 Assignments, syllabus & books"
     description: "Class-wise downloads for students and parents."
@@ -501,7 +480,7 @@ collections:
 
   - name: pages_academics
     label: "📝 Page text: Academics"
-    description: "Teaching methodology, courses, awards policy, calendars, important days and staff training."
+    description: "Teaching methodology, courses, awards policy, calendars and staff training."
     files:
       - name: page_academics
         label: "Academics page"
@@ -520,18 +499,6 @@ collections:
             fields:
               - { label: "Tab name", name: title, widget: string, hint: "e.g. School Calendar 2027-28" }
               - { label: "Image", name: image, widget: image, allow_multiple: false }
-          - label: "Important days"
-            name: days
-            widget: list
-            label_singular: "day"
-            summary: "{{fields.month}}/{{fields.day}} · {{fields.title}}"
-            hint: "For a fixed date fill Month and Day. For something like ‘2nd Sunday of May’ fill Month, Which Sunday-number and Weekday instead."
-            fields:
-              - { label: "Name of the day", name: title, widget: string }
-              - { label: "Month (1-12)", name: month, widget: number, value_type: int, min: 1, max: 12 }
-              - { label: "Date (1-31) — for fixed dates", name: day, widget: number, value_type: int, min: 1, max: 31, required: false }
-              - { label: "Which one (1 = first … 4 = fourth) — for “Nth weekday” days", name: nth, widget: number, value_type: int, min: 1, max: 4, required: false }
-              - { label: "Weekday — for “Nth weekday” days", name: weekday, widget: select, required: false, options: [{ label: "Sunday", value: 0 }, { label: "Monday", value: 1 }, { label: "Tuesday", value: 2 }, { label: "Wednesday", value: 3 }, { label: "Thursday", value: 4 }, { label: "Friday", value: 5 }, { label: "Saturday", value: 6 }] }
           - { label: "Student strength: academic year", name: strength_year, widget: string, hint: "e.g. 2026-27" }
           - label: "Student strength: class-wise table"
             name: strength_rows

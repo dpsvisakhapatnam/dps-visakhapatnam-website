@@ -72,7 +72,7 @@ NAV = [
     ]),
     ('Gallery', 'gallery.html', None),
     ('Updates', 'news.html', [
-        ('News & Circulars', 'news.html', 'Notices and media'),
+        ('News & Media', 'news.html', 'Achievements and media'),
         ('Resources & Downloads', 'resources.html', 'Assignments, syllabus, book list'),
         ('Assignments', 'resources.html#assignments', 'Class-wise PDFs'),
         ('Book List', 'resources.html#booklist', 'Class-wise book list'),
@@ -157,7 +157,7 @@ def footer():
       <li><a href="about.html">About us</a></li><li><a href="staff.html">Faculty &amp; staff</a></li><li><a href="academics.html">Academics</a></li>
       <li><a href="campus.html">Campus life</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="disclosure.html">Mandatory disclosure</a></li></ul></div>
     <div><h3>Parents &amp; students</h3><ul>
-      <li><a href="admissions.html">Admissions</a></li><li><a href="resources.html">Downloads</a></li><li><a href="news.html">News &amp; circulars</a></li>
+      <li><a href="admissions.html">Admissions</a></li><li><a href="resources.html">Downloads</a></li><li><a href="news.html">News &amp; media</a></li>
       <li><a href="{ERP}" target="_blank" rel="noopener">ERP portal</a></li><li><a href="{FEES}" target="_blank" rel="noopener">Pay school fees</a></li><li><a href="contact.html">Contact</a></li></ul></div>
     <div><h3>Useful links</h3><ul>
       <li><a href="https://swayam.gov.in/" target="_blank" rel="noopener">Swayam</a></li><li><a href="https://diksha.gov.in/" target="_blank" rel="noopener">Diksha</a></li>

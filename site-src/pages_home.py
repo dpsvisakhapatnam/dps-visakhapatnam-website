@@ -238,15 +238,6 @@ def build_index():
   <div class="steps" data-list="steps" data-src="admissions" data-tpl="step">{steps_html}</div>
   <p style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-green" href="admissions.html">Admission details</a><a class="btn btn-line" href="{doc('docs/Std_ApplicationForm.pdf')}">Application form (PDF)</a></p>
 </div></section>
-
-<section class="section"><div class="wrap">
-  <div class="split top">
-    <div class="reveal"><p class="eyebrow dark">Important days</p><h2>Our school year at a glance</h2><p>The school observes national and international days throughout the year. The next upcoming one is highlighted for you.</p>
-      <p><a class="btn btn-line" href="academics.html#calendar">Full calendars</a></p></div>
-    <div class="days" id="daysHome" data-list="days" data-src="academics" data-tpl="day" style="grid-template-columns:1fr">{days_html()}</div>
-  </div>
-</div></section>
-
 <section class="section alt" id="resources"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">For students &amp; parents</p><h2>Everything in one place</h2></div>
   <div class="quick reveal">
@@ -279,4 +270,4 @@ def build_index():
 </div></section>
 '''
     ld = '''<script type="application/ld+json">{"@context":"https://schema.org","@type":"School","name":"Delhi Public School Visakhapatnam Steel Plant","foundingDate":"1991","telephone":"+91-891-2510686","email":"dpsvisakhapatnam@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Sector VIII, Ukkunagaram","addressLocality":"Visakhapatnam","addressRegion":"Andhra Pradesh","postalCode":"530032","addressCountry":"IN"},"parentOrganization":{"@type":"Organization","name":"Delhi Public School Society"}}</script>'''
-    return page('index.html', 'Home', 'Delhi Public School, Visakhapatnam Steel Plant — educating the body, mind, heart and soul since 1991. Admissions, results, gallery, assignments, circulars and more.', None, body, extra_head=ld)
+    return page('index.html', 'Home', 'Delhi Public School, Visakhapatnam Steel Plant — educating the body, mind, heart and soul since 1991. Admissions, results, gallery, assignments and more.', None, body, extra_head=ld)
