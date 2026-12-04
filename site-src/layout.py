@@ -88,7 +88,7 @@ NAV = [
 ]
 
 TICKER = [
-    ('Assignments Aug–Sep 2026-27 now available', 'resources.html#assignments'),
+    ('Assignments Oct–Nov 2026-27 now available', 'resources.html#assignments'),
     ('Fee structure 2026-27', 'admissions.html#fees'),
     ('School calendar 2026-27', 'academics.html#calendar'),
     ('Careers360: India’s Best Schools 2026 — AAA+', 'index.html#recognition'),

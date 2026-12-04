@@ -132,7 +132,7 @@ def build_index():
     <a href="admissions.html#process" data-adm hidden><b>Admissions</b><span>Process, dates &amp; application form</span></a>
     <a href="{FEES}" target="_blank" rel="noopener"><b>Pay School Fees</b><span>Online via SBI Collect</span></a>
     <a href="{ERP}" target="_blank" rel="noopener"><b>ERP Portal</b><span>Parent &amp; student login</span></a>
-    <a href="resources.html#assignments"><b>Assignments</b><span>Aug–Sep 2026-27, all classes</span></a>
+    <a href="resources.html#assignments"><b>Assignments</b><span>Oct–Nov 2026-27, all classes</span></a>
     <a href="academics.html#calendar"><b>School Calendar</b><span>Academic &amp; assessment dates</span></a>
     <a href="disclosure.html"><b>Mandatory Disclosure</b><span>As per CBSE directive</span></a>
   </div>

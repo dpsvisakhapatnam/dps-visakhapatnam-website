@@ -167,7 +167,8 @@ SYL = [('Nursery', 'Class Nursery  Syllabus 2023-24.pdf'), ('Prep', 'Class Prep.
 
 
 def build_resources():
-    ach = ''.join(f'<li data-cat="assignments"><a href="{doc("docs/assignments/" + f)}" target="_blank" rel="noopener"><span class="ft">PDF</span><span><b>{l}</b><small>Assignment 2026-27 · PDF · {size_of(doc("docs/assignments/" + f))}</small></span></a></li>' for l, f in ASSIGN)
+    asg = json.load(open(os.path.join(ROOT, 'content', 'assignments.json'), encoding='utf8'))
+    ach = ''.join(f'<li data-cat="assignments"><a href="{esc(i["file"])}" target="_blank" rel="noopener"><span class="ft">PDF</span><span><b>{esc(i["label"])}</b><small>Assignment 2026-27 · PDF · {size_of(i["file"])}</small></span></a></li>' for i in asg.get('items', []))
     syl = ''.join(f'<li data-cat="syllabus"><a href="{doc("docs/syllabus/" + f)}" target="_blank" rel="noopener"><span class="ft">PDF</span><span><b>{l}</b><small>Syllabus break-up 2023-24 · PDF · {size_of(doc("docs/syllabus/" + f))}</small></span></a></li>' for l, f in SYL)
     book, mag = doc('docs/Book List 2026-27.pdf'), doc('docs/MAGAZINE 2025.pdf')
     forms = [('Student enrolment form', 'docs/Std_ApplicationForm.pdf'), ('Application form', 'docs/Application Form.pdf'), ('Transfer certificate sample', 'docs/tc sample.pdf'), ('Consent form 2021-22', 'docs/Consent Form 2021-22.pdf')]
@@ -178,7 +179,7 @@ def build_resources():
   <div class="docbar reveal"><input type="search" id="docQ" placeholder="Search all downloads — e.g. “class 7”, “syllabus”, “form”…" aria-label="Search downloads"><span class="note" id="docCount"></span></div>
 </div></section>
 <section class="section" id="assignments" style="padding-top:0"><div class="wrap">
-  <div class="section-head reveal"><p class="eyebrow dark">Aug – Sep Assignments 2026-27</p><h2 id="assignH">Assignments for all classes</h2><p id="assignNote">Classes Balvatika to II: August–September assignments. Classes 3 to 12: half-yearly exam (HYE) revision assignments. Please click on the class to download the assignment.</p></div>
+  <div class="section-head reveal"><p class="eyebrow dark">Assignments 2026-27</p><h2 id="assignH">Assignments for all classes</h2><p id="assignNote">{esc(asg.get("note", ""))}</p></div>
   <ul class="doclist" data-docs id="assignList">{ach}</ul>
 </div></section>
 
