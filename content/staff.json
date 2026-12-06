@@ -299,7 +299,7 @@
       "name": "Sunita Das",
       "role": "TEACHER",
       "qualification": "MA BEd",
-      "photo": "assets/img/img-staff-sunita-1-360.jpg"
+      "photo": "/uploads/whatsapp-image-2026-11-08-at-17.07.32.jpeg"
     },
     {
       "name": "Chandra Prakash Yadav",
@@ -322,27 +322,32 @@
     {
       "name": "Remya Rajiv",
       "role": "TEACHER",
-      "qualification": "M Sc Physics, B Ed"
+      "qualification": "M Sc Physics, B Ed",
+      "photo": "/uploads/whatsapp-image-2026-12-02-at-15.23.46.jpeg"
     },
     {
       "name": "K Sravani",
       "role": "TEACHER",
-      "qualification": "B Sc, B Ed"
+      "qualification": "B Sc, B Ed",
+      "photo": "/uploads/whatsapp-image-2026-12-04-at-21.03.34.jpeg"
     },
     {
       "name": "Priti Giri",
       "role": "Teacher",
-      "qualification": "BSc, Bed"
+      "qualification": "BSc, Bed",
+      "photo": "/uploads/whatsapp-image-2026-12-05-at-08.05.38.jpeg"
     },
     {
       "name": "R Dhana Lakshmi",
       "role": "Teacher",
-      "qualification": "Msc, Bed"
+      "qualification": "Msc, Bed",
+      "photo": "/uploads/whatsapp-image-2026-12-02-at-14.04.30.jpeg"
     },
     {
       "name": "Christy Babu",
       "role": "Teacher",
-      "qualification": "MA, B Ed"
+      "qualification": "MA, B Ed",
+      "photo": "/uploads/whatsapp-image-2026-12-04-at-21.07.22.jpeg"
     },
     {
       "name": "BVM Usha Kiranmayi",
@@ -357,7 +362,8 @@
     {
       "name": "Sujata Nayak",
       "role": "Teacher",
-      "qualification": "M Sc, B Ed"
+      "qualification": "M Sc, B Ed",
+      "photo": "/uploads/whatsapp-image-2026-12-06-at-12.03.35.jpeg"
     },
     {
       "name": "Milli Acharjya",
