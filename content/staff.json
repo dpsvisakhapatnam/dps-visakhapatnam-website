@@ -300,7 +300,7 @@
       "name": "Sunita Das",
       "role": "TEACHER",
       "qualification": "MA BEd",
-      "photo": ""
+      "photo": "/uploads/whatsapp-image-2026-12-06-at-12.46.23.jpeg"
     },
     {
       "name": "Chandra Prakash Yadav",
@@ -358,7 +358,8 @@
     {
       "name": "Tanushree Parida",
       "role": "Teacher",
-      "qualification": "MA, BED, MPHIL"
+      "qualification": "MA, BED, MPHIL",
+      "photo": "/uploads/whatsapp-image-2026-12-08-at-21.24.06.jpeg"
     },
     {
       "name": "Sujata Nayak",
@@ -369,12 +370,14 @@
     {
       "name": "Milli Acharjya",
       "role": "Teacher",
-      "qualification": "MA, B Ed"
+      "qualification": "MA, B Ed",
+      "photo": "/uploads/whatsapp-image-2026-12-06-at-15.25.10.jpeg"
     },
     {
       "name": "Ankita Kamodia",
       "role": "Teacher",
-      "qualification": "B Com, B Ed"
+      "qualification": "B Com, B Ed",
+      "photo": "/uploads/whatsapp-image-2026-12-08-at-21.20.31.jpeg"
     }
   ],
   "office": [
