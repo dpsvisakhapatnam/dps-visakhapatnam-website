@@ -428,7 +428,7 @@ address p{margin:0 0 14px}
 .tiny{margin-top:12px;max-width:28em;font-style:italic;opacity:.8}
 .credit{padding:0 0 calc(22px + env(safe-area-inset-bottom));text-align:center;font-size:.78rem;letter-spacing:.03em;color:rgba(255,255,255,.62)}
 @media(max-width:700px){.credit{padding-bottom:calc(92px + env(safe-area-inset-bottom))}}
-.credit p{margin:0}.credit .alum{margin:4px auto 0;max-width:34em;font:400 .78rem var(--sans);letter-spacing:.03em;color:rgba(255,255,255,.62);text-wrap:balance}
+.credit p{margin:0}.credit .alum{margin:4px auto 0;max-width:64em;font:400 .78rem var(--sans);letter-spacing:.03em;color:rgba(255,255,255,.62);text-wrap:balance}
 .credit b{font-weight:600;color:rgba(255,255,255,.86)}.credit a{color:rgba(255,255,255,.86);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}.credit a:hover{color:#fff;border-bottom-color:#fff}
 .legal{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;font-size:.82rem;opacity:.75;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
