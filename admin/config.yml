@@ -531,6 +531,7 @@ collections:
         file: content/page-admissions.json
         format: json
         fields:
+          - { label: "Registration form link", name: registration_url, widget: string, hint: "The online Registration cum Application form. Used by the Apply Online button, the home page button and the Register buttons. Paste the new link here each year." }
           - label: "Admission steps (also shown on the home page)"
             name: steps
             widget: list
@@ -540,6 +541,7 @@ collections:
               - { label: "When", name: when, widget: string, hint: "e.g. Dec – Jan" }
               - { label: "Title", name: title, widget: string }
               - { label: "Details", name: text, widget: text }
+              - { label: "Show the “Register online” button on this step", name: register, widget: boolean, default: false, required: false }
           - { label: "Withdrawal procedure", name: withdrawal_md, widget: markdown }
           - label: "Frequently asked questions"
             name: faq

@@ -4,17 +4,20 @@
     {
       "when": "Dec – Jan",
       "title": "Registration",
-      "text": "Names are registered from the second half of December to January."
+      "text": "Names are registered from the second half of December to January.",
+      "register": true
     },
     {
       "when": "After tests",
       "title": "Selection list",
-      "text": "The list of selected candidates goes up on the School Notice Board."
+      "text": "The list of selected candidates goes up on the School Notice Board.",
+      "register": false
     },
     {
       "when": "April",
       "title": "Session begins",
-      "text": "Orientation for new parents; school opens on the first working day of April."
+      "text": "Orientation for new parents; school opens on the first working day of April.",
+      "register": false
     }
   ],
   "faq": [
@@ -58,5 +61,6 @@
       "question": "How is promotion decided?",
       "answer": "Promotion is based on the whole year’s performance. For Classes II–VIII the final marks take 20% of weekly tests, 30% of the half-yearly and 50% of the annual examination into account."
     }
-  ]
+  ],
+  "registration_url": "https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/registration/"
 }

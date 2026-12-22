@@ -1,7 +1,7 @@
 import json
 import os
 from core import img, thumb, doc, esc
-from layout import ICON, page, ERP, FEES, PHONE, PHONE_TEL, EMAIL
+from layout import ICON, page, ERP, FEES, PHONE, PHONE_TEL, EMAIL, REGISTER_URL
 
 # (month, day) or (month, nth, weekday[0=Sun]) -> title
 DAYS = [
@@ -100,7 +100,8 @@ def build_index():
              ('Feb – Mar', 'Test & interview', 'Written test in English, Hindi and Maths. Nursery: a meeting with teachers and the Principal.'),
              ('After tests', 'Selection list', 'The final list of selected candidates is displayed on the School Notice Board.'),
              ('April', 'Session begins', 'An orientation programme is held for new parents; school starts on the first working day of April.')]
-    steps_html = ''.join(f'<div class="step reveal"><small>{a}</small><h3>{b}</h3><p>{c}</p></div>' for a, b, c in steps)
+    reg_btn = f'<p><a class="btn btn-gold btn-sm" data-reg href="{REGISTER_URL}" target="_blank" rel="noopener">Register online</a></p>'
+    steps_html = ''.join(f'<div class="step reveal"><small>{a}</small><h3>{b}</h3><p>{c}</p>{reg_btn if b == "Registration" else ""}</div>' for a, b, c in steps)
 
     body = f'''
 <section class="hero" aria-label="Welcome">
@@ -116,7 +117,7 @@ def build_index():
     <h1>Service <em>before</em> Self.</h1>
     <p class="lead" data-text="hero_lead">For over three decades we have nurtured the body, mind, heart and soul of every child — so they can excel in academics and leave a legacy.</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="admissions.html#process" data-adm hidden>Admissions</a>
+      <a class="btn btn-gold" href="{REGISTER_URL}" target="_blank" rel="noopener" data-reg data-adm hidden>Admissions Open 2027–28</a>
       <a class="btn btn-ghost" href="contact.html#visit">Plan a campus visit</a>
       <a class="btn btn-ghost" href="#life">See life at DPS</a>
     </div>

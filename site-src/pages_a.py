@@ -1,6 +1,6 @@
 import re
 from core import img, thumb, doc, esc, main_of, rewrite_links, text_of, size_of, ORIG
-from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, EMAIL
+from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, EMAIL, REGISTER_URL
 from data import parse_staff, staff_photo, initials
 from pages_home import days_html
 
@@ -256,11 +256,19 @@ def build_admissions():
              ('Feb – Mar', 'Test & interview', 'Written test in English, Hindi and Maths. Nursery: meeting with teachers and Principal with parents.'),
              ('After tests', 'Selection list', 'The list of selected candidates goes up on the School Notice Board.'),
              ('April', 'Session begins', 'Orientation for new parents; school opens on the first working day of April.')]
-    sh = ''.join(f'<div class="step reveal"><small>{a}</small><h3>{b}</h3><p>{c}</p></div>' for a, b, c in steps)
+    reg_btn = f'<p><a class="btn btn-gold btn-sm" data-reg href="{REGISTER_URL}" target="_blank" rel="noopener">Register online</a></p>'
+    sh = ''.join(f'<div class="step reveal"><small>{a}</small><h3>{b}</h3><p>{c}</p>{reg_btn if b == "Registration" else ""}</div>' for a, b, c in steps)
     fee_url = doc('docs/Fee Structure 2026-27.jpeg')
     tc = doc('docs/tc sample.pdf')
     body = hero_page('Admissions', 'Welcome to the DPS family. Here is everything you need to apply, in one place.') + subnav([
-        ('process', 'Process'), ('fees', 'Fees 2026-27'), ('uniform', 'Uniform'), ('forms', 'Forms'), ('withdrawal', 'Withdrawal & TC'), ('faq', 'FAQs')]) + f'''
+        ('register', 'Register Now', 'data-adm hidden'), ('process', 'Process'), ('fees', 'Fees 2026-27'), ('uniform', 'Uniform'), ('forms', 'Forms'), ('withdrawal', 'Withdrawal & TC'), ('faq', 'FAQs')]) + f'''
+<section class="section" id="register" data-adm hidden><div class="wrap">
+  <div class="cta reveal">
+    <div><h2>Admissions open · Session 2027–28</h2><p>Register online with the Registration cum Application form.</p></div>
+    <div class="actions"><a class="btn btn-gold" data-reg href="{REGISTER_URL}" target="_blank" rel="noopener">Registration cum Application form →</a></div>
+  </div>
+</div></section>
+
 <section class="section" id="process"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">Admission process</p><h2>From registration to the first day</h2></div>
   <div class="steps" data-list="steps" data-tpl="step">{sh}</div>

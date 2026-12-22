@@ -3,6 +3,7 @@ import json, re
 from core import esc, text_of
 
 SITE = 'Delhi Public School Visakhapatnam Steel Plant'
+REGISTER_URL = 'https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/registration/'  # Registration cum Application form (also editable in the admin: Admissions page)
 PHONE = '(0891) 2510686'
 PHONE_TEL = '+918912510686'
 EMAIL = 'dpsvisakhapatnam@gmail.com'
@@ -171,6 +172,7 @@ def footer():
 <aside class="dock" aria-label="Quick actions">
   <a href="{ERP}" target="_blank" rel="noopener">{ICON['login']}Parent<br>Login</a>
   <a href="{FEES}" target="_blank" rel="noopener">{ICON['rupee']}Pay<br>Fees</a>
+  <a href="{REGISTER_URL}" target="_blank" rel="noopener" data-reg data-adm hidden>{ICON['edit']}Apply<br>Online</a>
   <a href="tel:{PHONE_TEL}" class="gold">{ICON['phone']}Call</a>
 </aside>
 <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
@@ -196,7 +198,7 @@ def hero_page(title, sub, crumbs=None):
 
 
 def subnav(items):
-    return '<nav class="subnav" aria-label="On this page"><div class="wrap">' + ''.join(f'<a href="#{i}">{esc(t)}</a>' for i, t in items) + '</div></nav>'
+    return '<nav class="subnav" aria-label="On this page"><div class="wrap">' + ''.join(f'<a href="#{it[0]}"{(" " + it[2]) if len(it) > 2 else ""}>{esc(it[1])}</a>' for it in items) + '</div></nav>'
 
 
 def add_ids(body):
