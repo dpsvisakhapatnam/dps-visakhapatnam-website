@@ -1,6 +1,6 @@
 import re
 from core import img, thumb, doc, esc, main_of, rewrite_links, text_of, size_of, ORIG
-from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, EMAIL, REGISTER_URL
+from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, EMAIL, REGISTER_URL, PROSPECTUS
 from data import parse_staff, staff_photo, initials
 from pages_home import days_html
 
@@ -261,7 +261,7 @@ def build_admissions():
     fee_url = doc('docs/Fee Structure 2026-27.jpeg')
     tc = doc('docs/tc sample.pdf')
     body = hero_page('Admissions', 'Welcome to the DPS family. Here is everything you need to apply, in one place.') + subnav([
-        ('register', 'Register Now', 'data-adm hidden'), ('process', 'Process'), ('fees', 'Fees 2026-27'), ('uniform', 'Uniform'), ('forms', 'Forms'), ('withdrawal', 'Withdrawal & TC'), ('faq', 'FAQs')]) + f'''
+        ('register', 'Register Now', 'data-adm hidden'), ('prospectus', 'Prospectus'), ('process', 'Process'), ('fees', 'Fees 2026-27'), ('uniform', 'Uniform'), ('forms', 'Forms'), ('withdrawal', 'Withdrawal & TC'), ('faq', 'FAQs')]) + f'''
 <section class="section" id="register" data-adm hidden><div class="wrap">
   <div class="cta reveal">
     <div><h2>Admissions open · Session 2027–28</h2><p>Register online with the Registration cum Application form.</p></div>
@@ -269,10 +269,17 @@ def build_admissions():
   </div>
 </div></section>
 
+<section class="section alt" id="prospectus"><div class="wrap">
+  <div class="split top">
+    <div class="reveal"><p class="eyebrow dark">School prospectus 2026-27</p><h2>Prospectus cum Registration Form</h2>
+      <p>Everything about the school in one document: curriculum, syllabus, uniform and the registration form.</p>
+      <p><a class="btn btn-green" data-pros href="{PROSPECTUS}" target="_blank" rel="noopener">Download the prospectus (PDF)</a></p></div>
+  </div>
+</div></section>
+
 <section class="section" id="process"><div class="wrap">
   <div class="section-head reveal"><p class="eyebrow dark">Admission process</p><h2>From registration to the first day</h2></div>
   <div class="steps" data-list="steps" data-tpl="step">{sh}</div>
-  <div class="callout reveal" style="margin-top:28px"><b>Written test:</b> English, Hindi and Mathematics. For Nursery, a meeting with the concerned teachers and the Principal along with parents.</div>
 </div></section>
 
 <section class="section alt" id="fees"><div class="wrap">

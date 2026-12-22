@@ -30,7 +30,7 @@
 
   /* Admissions promotions: hidden by default, switched on from the editor (Page text: Home -> "Show Admissions promotions") */
   /* the registration form address is edited once (Admissions page) and used by every Register / Apply button */
-  need('page-admissions').then(d => { if (d && d.registration_url) document.querySelectorAll('[data-reg]').forEach(a => { a.href = d.registration_url; }); });
+  need('page-admissions').then(d => { if (!d) return; if (d.registration_url) document.querySelectorAll('[data-reg]').forEach(a => { a.href = d.registration_url; }); if (d.prospectus_file) document.querySelectorAll('[data-pros]').forEach(a => { a.href = encodeURI(rel(d.prospectus_file)); }); });
   need('page-index').then(d => { if (d && d.show_admissions === true) document.querySelectorAll('[data-adm]').forEach(e => { e.hidden = false; }); });
 
   /* notice ticker (every page) */

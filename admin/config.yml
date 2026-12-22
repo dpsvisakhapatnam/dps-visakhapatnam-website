@@ -531,6 +531,7 @@ collections:
         file: content/page-admissions.json
         format: json
         fields:
+          - { label: "School prospectus (PDF)", name: prospectus_file, widget: file, required: false, hint: "Upload the new prospectus PDF here to replace the old one. The Download button on the Admissions page uses this file." }
           - { label: "Registration form link", name: registration_url, widget: string, hint: "The online Registration cum Application form. Used by the Apply Online button, the home page button and the Register buttons. Paste the new link here each year." }
           - label: "Admission steps (also shown on the home page)"
             name: steps

@@ -4,6 +4,7 @@ from core import esc, text_of
 
 SITE = 'Delhi Public School Visakhapatnam Steel Plant'
 REGISTER_URL = 'https://forms.edunexttechnologies.com/forms/dps-visakhapatnam/registration/'  # Registration cum Application form (also editable in the admin: Admissions page)
+PROSPECTUS = 'docs/dps-prospectus-2026-27.pdf'  # school prospectus (also replaceable in the admin: Admissions page)
 PHONE = '(0891) 2510686'
 PHONE_TEL = '+918912510686'
 EMAIL = 'dpsvisakhapatnam@gmail.com'
@@ -57,6 +58,7 @@ NAV = [
     ]),
     ('Admissions', 'admissions.html', [
         ('Admission Process', 'admissions.html#process', 'Step by step'),
+        ('Prospectus', 'admissions.html#prospectus', 'Download the PDF'),
         ('Fee Structure 2026-27', 'admissions.html#fees', 'Download or view'),
         ('Uniform', 'admissions.html#uniform', 'Summer & winter'),
         ('Application Form', 'admissions.html#forms', 'Registration cum enrolment'),

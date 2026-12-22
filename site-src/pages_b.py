@@ -1,6 +1,6 @@
 import os, re, json
 from core import img, thumb, doc, esc, main_of, rewrite_links, text_of, size_of, ORIG, read_crawl, clean_html
-from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, EMAIL
+from layout import ICON, page, hero_page, subnav, ERP, FEES, PHONE, PHONE_TEL, EMAIL, PROSPECTUS
 from pages_a import prose, docimg
 from pages_home import GAL, gallery_html
 
@@ -173,6 +173,7 @@ def build_resources():
     book, mag = doc('docs/Book List 2026-27.pdf'), doc('docs/MAGAZINE 2025.pdf')
     forms = [('Student enrolment form', 'docs/Std_ApplicationForm.pdf'), ('Application form', 'docs/Application Form.pdf'), ('Transfer certificate sample', 'docs/tc sample.pdf'), ('Consent form 2021-22', 'docs/Consent Form 2021-22.pdf')]
     fm = ''.join(f'<li data-cat="forms"><a href="{doc(r)}" target="_blank" rel="noopener"><span class="ft">PDF</span><span><b>{t}</b><small>Form · PDF · {size_of(doc(r))}</small></span></a></li>' for t, r in forms)
+    fm = f'<li data-cat="forms"><a href="{PROSPECTUS}" target="_blank" rel="noopener"><span class="ft">PDF</span><span><b>School prospectus 2026-27</b><small>Prospectus cum Registration Form · PDF · {size_of(PROSPECTUS)}</small></span></a></li>' + fm
     body = hero_page('Resources & Downloads', 'Assignments, syllabus break-ups, book lists, the school magazine and forms — all downloadable.') + subnav([
         ('assignments', 'Assignments'), ('booklist', 'Book List'), ('syllabus', 'Syllabus'), ('magazine', 'Magazine'), ('forms', 'Forms'), ('careers', 'Careers')]) + f'''
 <section class="section tight"><div class="wrap">
