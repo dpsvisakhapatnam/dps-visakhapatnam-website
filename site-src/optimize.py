@@ -155,5 +155,33 @@ def minify():
         print(f'  minified {f}: {before // 1024} KB -> {os.path.getsize(p) // 1024} KB')
 
 
+def admissions_default():
+    """Ship the admissions promos already visible when the editor switch is on, so nothing pops in and shifts the page."""
+    import json
+    flag = json.load(open(os.path.join(ROOT, 'content', 'page-index.json'), encoding='utf8')).get('show_admissions') is True
+    if not flag:
+        return
+    for page in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        s = open(page, encoding='utf8').read()
+        t = s.replace(' data-adm hidden', ' data-adm')
+        if t != s:
+            open(page, 'w', encoding='utf8').write(t)
+
+
+def inline_css():
+    """Put the (minified) stylesheet inside each page: the browser no longer waits for a second download before it can paint."""
+    css = open(os.path.join(ROOT, 'styles.css'), encoding='utf8').read().strip()
+    if '</style' in css:
+        return
+    n = 0
+    for page in sorted(glob.glob(os.path.join(ROOT, '*.html'))):
+        s = open(page, encoding='utf8').read()
+        tag = '<link rel="stylesheet" href="styles.css">'
+        if tag in s:
+            open(page, 'w', encoding='utf8').write(s.replace(tag, '<style>' + css + '</style>', 1))
+            n += 1
+    print(f'  stylesheet inlined into {n} pages')
+
+
 if __name__ == '__main__':
     process_html(make_variants())

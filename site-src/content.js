@@ -31,7 +31,7 @@
   /* Admissions promotions: hidden by default, switched on from the editor (Page text: Home -> "Show Admissions promotions") */
   /* the registration form address is edited once (Admissions page) and used by every Register / Apply button */
   need('page-admissions').then(d => { if (!d) return; if (d.registration_url) document.querySelectorAll('[data-reg]').forEach(a => { a.href = d.registration_url; }); if (d.prospectus_file) document.querySelectorAll('[data-pros]').forEach(a => { a.href = encodeURI(rel(d.prospectus_file)); }); });
-  need('page-index').then(d => { if (d && d.show_admissions === true) document.querySelectorAll('[data-adm]').forEach(e => { e.hidden = false; }); });
+  need('page-index').then(d => { if (d && typeof d.show_admissions === 'boolean') document.querySelectorAll('[data-adm]').forEach(e => { e.hidden = !d.show_admissions; }); });
 
   /* notice ticker (every page) */
   job('.ticker', ['notices'], n => {
@@ -148,7 +148,8 @@
     const el = $('#gallery'); let it = (g && g.items) || []; if (!it.length) return;
     const lim = +el.dataset.limit; if (lim) it = it.slice(0, lim);
     document.querySelectorAll('.filters .chip[data-f]').forEach(c => { c.hidden = c.dataset.f !== 'all' && !it.some(i => (i.category || 'culture') === c.dataset.f); });
-    el.innerHTML = it.map((i, k) => `<button data-c="${esc(i.category || 'culture')}" data-cap="${esc(i.caption || '')}" class="g${i.wide ? ' wide' : ''}">${imgTag(i.image, 640, i.alt || i.caption || 'School photo', (k < 4 ? 'loading="eager" ' : '') + (i.w && i.h ? `width="${i.w}" height="${i.h}"` : ''))}</button>`).join('');
+    const same = it.length === el.children.length && it.every((i, k) => { const b = el.children[k], m = b.querySelector('img'); return m && b.dataset.c === (i.category || 'culture') && b.dataset.cap === (i.caption || '') && m.getAttribute('src') === i.image && m.alt === (i.alt || i.caption || 'School photo'); });
+    if (!same) el.innerHTML = it.map((i, k) => `<button data-c="${esc(i.category || 'culture')}" data-cap="${esc(i.caption || '')}" class="g${i.wide ? ' wide' : ''}">${imgTag(i.image, 640, i.alt || i.caption || 'School photo', (k < 4 ? 'loading="eager" ' : '') + (i.w && i.h ? `width="${i.w}" height="${i.h}"` : ''))}</button>`).join('');
   });
   job('#albumsList', ['albums'], a => {
     const al = (a && a.items) || []; if (!al.length) return;
@@ -166,7 +167,7 @@
   let markedP;
   const loadMarked = () => markedP || (markedP = new Promise(res => {
     if (window.marked) return res(window.marked);
-    const sc = document.createElement('script'); sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js';
+    const sc = document.createElement('script'); sc.src = 'assets/marked.min.js';
     sc.onload = () => res(window.marked); sc.onerror = () => res(null); document.head.appendChild(sc);
   }));
   const cleanHtml = html => {
@@ -213,8 +214,8 @@
       pageEls.forEach(el => {
         try {
           const d = data['page-' + (el.dataset.src || pageName)]; if (!d) return;
-          if (el.dataset.text !== undefined) { const v = d[el.dataset.text]; if (v) el.textContent = v; }
-          else if (el.dataset.md !== undefined) { const v = d[el.dataset.md]; if (v && String(v).trim()) el.innerHTML = mdToHtml(v, mk); }
+          if (el.dataset.text !== undefined) { const v = d[el.dataset.text]; if (v && el.textContent !== v) el.textContent = v; }
+          else if (el.dataset.md !== undefined) { const v = d[el.dataset.md]; if (v && String(v).trim()) { const h = mdToHtml(v, mk), t = document.createElement('template'); t.innerHTML = h; const sig = n => n.textContent.replace(/\s+/g, '') + '|' + [...n.querySelectorAll('a')].map(a => a.getAttribute('href')).join(); if (sig(t.content) !== sig(el)) el.innerHTML = h; } }
           else if (el.dataset.docimg !== undefined) { const v = d[el.dataset.docimg]; if (v) { const b = el.querySelector('.docimg'); if (b) { const u = encodeURI(rel(v)); b.dataset.zoom = u; const im = b.querySelector('img'); if (im) im.src = u; } } }
           else if (el.dataset.list !== undefined) {
             const arr = d[el.dataset.list]; if (!Array.isArray(arr) || !arr.length) return;

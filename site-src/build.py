@@ -81,5 +81,7 @@ shutil.copyfile(os.path.join(ROOT, 'site-src', 'content.js'), os.path.join(ROOT,
 import optimize
 optimize.make_logo()
 optimize.process_html(optimize.make_variants())
+optimize.admissions_default()
 optimize.minify()
+optimize.inline_css()
 print('search entries', len(index))
