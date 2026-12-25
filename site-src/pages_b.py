@@ -284,11 +284,6 @@ def build_contact():
       <a href="https://www.facebook.com/profile.php?id=100074407933164" target="_blank" rel="noopener"><span class="ico">{ICON['globe']}</span><p><small>Facebook</small>DPS Visakhapatnam</p></a>
     </div>
     <p><a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&destination=Delhi+Public+School+Visakhapatnam+Steel+Plant" target="_blank" rel="noopener">Get directions →</a></p>
-    <form class="form" data-mailto="{EMAIL}" data-subject="Message from website" style="margin-top:28px">
-      <div class="row"><label>Your name<input name="Name" required autocomplete="name"></label><label>Email or phone<input name="Contact" required></label></div>
-      <label>Message<textarea name="Message" rows="4" required></textarea></label>
-      <button class="btn btn-green" type="submit">Send message</button><p class="note" style="margin:0">Opens your email app, addressed to the school office.</p>
-    </form>
   </div>
   <div class="map reveal"><iframe title="Map to Delhi Public School Visakhapatnam" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Delhi%20Public%20School%20Visakhapatnam%20Steel%20Plant&output=embed"></iframe></div>
 </div></section>

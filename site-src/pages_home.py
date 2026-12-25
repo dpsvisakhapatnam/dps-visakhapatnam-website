@@ -260,11 +260,6 @@ def build_index():
       <a href="tel:{PHONE_TEL}"><span class="ico">{ICON['phone']}</span><p><small>Phone</small>{PHONE} · 0891 2886880</p></a>
       <a href="mailto:{EMAIL}"><span class="ico">{ICON['mail']}</span><p><small>Email</small>{EMAIL}</p></a>
     </div>
-    <form class="form" data-mailto="{EMAIL}" data-subject="Message from website">
-      <div class="row"><label>Your name<input name="Name" required autocomplete="name"></label><label>Email or phone<input name="Contact" required></label></div>
-      <label>Message<textarea name="Message" rows="3" required></textarea></label>
-      <button class="btn btn-green" type="submit">Send message</button><p class="note" style="margin:0">Opens your email app, addressed to the school office.</p>
-    </form>
   </div>
   <div class="map reveal"><iframe title="Map to Delhi Public School Visakhapatnam" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Delhi%20Public%20School%20Visakhapatnam%20Steel%20Plant&output=embed"></iframe></div>
 </div></section>
