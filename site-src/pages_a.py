@@ -241,7 +241,7 @@ FAQ = [
     ('Which board does the school follow?', 'The school prepares students for the All India Secondary School Examination and the All India Senior School Certificate Examination under the 10+2 scheme of the Central Board of Secondary Education (CBSE), New Delhi.'),
     ('Which subject combinations are available in Classes XI–XII?', 'Science (Biology or Maths stream with English, Physics and Chemistry) and Commerce (English, Business Studies, Accountancy, Economics), with optional Physical Education, Informatics Practices and more. See the Academics page for the full table.'),
     ('How do I withdraw my child?', 'A clear calendar month’s notice in writing, or a month’s fee in lieu of notice, is required. Those who leave in May must pay the fee for June. The Transfer Certificate is issued once all dues are settled.'),
-    ('How are fees paid?', 'Fees can be paid online through SBI Collect. The fee structure for 2026-27 is available on this page.'),
+    ('How are fees paid?', 'The fee structure for 2026-27 is available on this page. For any fee query, please call the school office.'),
     ('Is school uniform compulsory?', 'Yes. All students from Class I upwards must wear the prescribed uniform at school, during examinations and on organised tours. A tie is compulsory from Class III onwards.'),
     ('Does the school provide transport?', 'Yes — transport is available through the school’s own and outsourced buses. Health and medical check-ups are done by the Visakhapatnam Steel General Hospital (VSGH).'),
     ('How is promotion decided?', 'Promotion is based on the whole year’s performance. For Classes II–VIII the final marks take 20% of weekly tests, 30% of the half-yearly and 50% of the annual examination into account.'),
@@ -287,7 +287,7 @@ def build_admissions():
   <div class="split top">
     <div class="reveal"><div id="feeTable">{fee_table()}</div><p class="note" id="feeNote" style="margin-top:12px">Transcribed from the official fee structure dated 16-02-2026 (VSP / NVSP columns as published by the school). The signed document is the authority — see the scan alongside. Items marked “at admission” are payable once; annual fees every year at the start of the session; monthly heads are payable quarterly.</p></div>
     <div class="reveal"><div id="feeScan">{docimg('docs/Fee Structure 2026-27.jpeg', 'Fee structure 2026-27 (official scan)')}</div>
-      <div class="card" style="margin-top:16px"><div class="ico">{ICON['rupee']}</div><h3>Pay fees online</h3><p>Pay securely through SBI Collect. For clarifications call the school office on {PHONE}.</p><p style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-green" href="{FEES}" target="_blank" rel="noopener">Pay school fees →</a> <a id="feeDl" class="btn btn-line btn-sm" href="{fee_url}" download>Download scan</a></p></div></div>
+      <div class="card" style="margin-top:16px"><div class="ico">{ICON['rupee']}</div><h3>Fee queries</h3><p>For clarifications call the school office on {PHONE}.</p><p style="display:flex;gap:10px;flex-wrap:wrap"><a id="feeDl" class="btn btn-green btn-sm" href="{fee_url}" download>Download scan</a></p></div></div>
   </div>
 </div></section>
 

@@ -161,7 +161,7 @@ def footer():
       <li><a href="campus.html">Campus life</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="disclosure.html">Mandatory disclosure</a></li></ul></div>
     <div><h3>Parents &amp; students</h3><ul>
       <li><a href="admissions.html">Admissions</a></li><li><a href="resources.html">Downloads</a></li><li><a href="news.html">News &amp; media</a></li>
-      <li><a href="{ERP}" target="_blank" rel="noopener">ERP portal</a></li><li><a href="{FEES}" target="_blank" rel="noopener">Pay school fees</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <li><a href="{ERP}" target="_blank" rel="noopener">ERP portal</a></li><li><a href="contact.html">Contact</a></li></ul></div>
     <div><h3>Useful links</h3><ul>
       <li><a href="https://swayam.gov.in/" target="_blank" rel="noopener">Swayam</a></li><li><a href="https://diksha.gov.in/" target="_blank" rel="noopener">Diksha</a></li>
       <li><a href="http://www.cbse.nic.in/" target="_blank" rel="noopener">CBSE</a></li><li><a href="http://www.ncert.nic.in/" target="_blank" rel="noopener">NCERT</a></li>
@@ -173,7 +173,6 @@ def footer():
 
 <aside class="dock" aria-label="Quick actions">
   <a href="{ERP}" target="_blank" rel="noopener">{ICON['login']}Parent<br>Login</a>
-  <a href="{FEES}" target="_blank" rel="noopener">{ICON['rupee']}Pay<br>Fees</a>
   <a href="{REGISTER_URL}" target="_blank" rel="noopener" data-reg data-adm hidden>{ICON['edit']}Apply<br>Online</a>
   <a href="tel:{PHONE_TEL}" class="gold">{ICON['phone']}Call</a>
 </aside>
