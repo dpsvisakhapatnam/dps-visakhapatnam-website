@@ -71,7 +71,7 @@ def mentor_cards(lst):
 
 
 def build_about():
-    pm = img('img/principal_msg.jpg', 1400, name='principal-message')
+    pm = img('img/principal_new.jpg', 1000, name='principal-message')
     px = img('img/principal1.jpeg', 900, name='principal')
     body = hero_page('About DPS Visakhapatnam', 'Established in 1991 in the Steel Township, under the aegis of the Delhi Public School Society, New Delhi.') + subnav([
         ('school', 'Our School'), ('philosophy', 'Philosophy'), ('principal', "Principal's Message"), ('society', 'DPS Society'), ('management', 'Management')]) + f'''
@@ -105,7 +105,7 @@ def build_about():
       <p>“Children are our priority, change is the reality, collaboration is our strategy.” Technology and automation have been incorporated in the school system, ensuring faster and more convenient way of interaction with our stakeholders. Digital classrooms have been introduced to equip teachers and students with 21st century skills, necessary for all to be lifelong learners. Thus, DPS re-affirms that we need to be adaptive and accommodating in this changing world. It is only a collaborative effort of teachers and parents that can lay out the right path, where students are prepared to face all challenges of the world.</p>
       <p class="sig"><strong>S K Pandey</strong><br>Principal, DPS Visakhapatnam</p></div></div>
   </div>
-  <div class="photo reveal" style="margin-top:44px;aspect-ratio:21/9"><img src="{pm}" alt="The Principal at his desk" loading="lazy" style="object-position:center 30%"></div>
+  <div class="photo reveal" style="margin:44px auto 0;max-width:460px;aspect-ratio:3/4"><img src="{pm}" alt="Mr. Samir Kumar Pandey, Principal" width="1000" height="1333" loading="lazy"></div>
 </div></section>
 
 <section class="section alt" id="society"><div class="wrap split top">
