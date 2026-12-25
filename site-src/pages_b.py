@@ -293,21 +293,12 @@ def build_contact():
   <div class="map reveal"><iframe title="Map to Delhi Public School Visakhapatnam" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Delhi%20Public%20School%20Visakhapatnam%20Steel%20Plant&output=embed"></iframe></div>
 </div></section>
 
-<section class="section alt" id="visit"><div class="wrap split top">
-  <div class="reveal"><p class="eyebrow dark">Campus visit</p><h2>Schedule a visit</h2><p>See the classrooms, labs, library and playground first-hand and meet the people who will teach your child. Pick a preferred date and we’ll confirm.</p></div>
-  <form class="form card reveal" data-mailto="{EMAIL}" data-subject="Campus visit request">
-    <div class="row"><label>Parent’s name<input name="Parent" required autocomplete="name"></label><label>Mobile<input name="Mobile" type="tel" required autocomplete="tel"></label></div>
-    <div class="row"><label>Preferred date<input name="Date" type="date" required></label><label>Class of interest<input name="Class"></label></div>
-    <button class="btn btn-green" type="submit">Request a visit</button><p class="note" style="margin:0">Opens your email app, addressed to the school office.</p>
-  </form>
-</div></section>
-
 <section class="section" id="alumni"><div class="wrap split">
   <div class="reveal"><p class="eyebrow dark">Alumni</p><h2>Once a DPSian, always a DPSian</h2><p>Our alumni carry the spirit of “Service before Self” into every field. Graduates are welcome to reconnect with the school, mentor current students and visit campus.</p>
     <p><a class="btn btn-green" href="mailto:{EMAIL}?subject=Alumni%20connect">Write to the alumni desk</a></p></div>
   <div class="photo reveal" style="aspect-ratio:4/3"><img src="assets/gallery/e20.jpg" alt="Students in green blazers stand in line at the Investiture Ceremony" loading="lazy"></div>
 </div></section>'''
-    return page('contact.html', 'Contact Us', 'Contact Delhi Public School Visakhapatnam Steel Plant: address, phone, email, map and campus visit request.', 'More', body)
+    return page('contact.html', 'Contact Us', 'Contact Delhi Public School Visakhapatnam Steel Plant: address, phone, email, map and message form.', 'More', body)
 
 
 def build_404():

@@ -118,7 +118,6 @@ def build_index():
     <p class="lead" data-text="hero_lead">For over three decades we have nurtured the body, mind, heart and soul of every child — so they can excel in academics and leave a legacy.</p>
     <div class="hero-cta">
       <a class="btn btn-gold" href="{REGISTER_URL}" target="_blank" rel="noopener" data-reg data-adm hidden>Admissions Open 2027–28</a>
-      <a class="btn btn-ghost" href="contact.html#visit">Plan a campus visit</a>
       <a class="btn btn-ghost" href="#life">See life at DPS</a>
     </div>
   </div>
